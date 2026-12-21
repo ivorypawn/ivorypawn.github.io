@@ -1,0 +1,104 @@
+{{- $speakerKey := "" -}}
+{{- $time := "" -}}
+{{- if .IsNamedParams -}}
+  {{- $speakerKey = .Get "speaker" | default "" -}}
+  {{- $time = .Get "time" | default "" -}}
+{{- else -}}
+  {{- $speakerKey = .Get 0 | default "" -}}
+  {{- $time = .Get 1 | default "" -}}
+{{- end -}}
+
+{{- $preset := dict -}}
+{{- if and $speakerKey .Page.Params.speakers -}}
+  {{- with index .Page.Params.speakers $speakerKey -}}
+    {{- $preset = . -}}
+  {{- end -}}
+{{- end -}}
+
+{{- $name := $preset.name | default $speakerKey | default "Speaker" -}}
+{{- $role := $preset.role | default "" -}}
+{{- $avatar := $preset.avatar | default "" -}}
+{{- $initials := $preset.initials | default "" -}}
+{{- $theme := $preset.theme | default "" -}}
+{{- $avatarBg := $preset.avatar_bg | default "" -}}
+{{- $avatarColor := $preset.avatar_color | default "" -}}
+{{- $darkAvatarBg := $preset.dark_avatar_bg | default "" -}}
+{{- $darkAvatarColor := $preset.dark_avatar_color | default "" -}}
+{{- $own := $preset.own | default false -}}
+
+{{- if .IsNamedParams -}}
+  {{- with .Get "name" }}{{ $name = . }}{{ end -}}
+  {{- with .Get "role" }}{{ $role = . }}{{ end -}}
+  {{- with .Get "avatar" }}{{ $avatar = . }}{{ end -}}
+  {{- with .Get "initials" }}{{ $initials = . }}{{ end -}}
+  {{- with .Get "theme" }}{{ $theme = . }}{{ end -}}
+  {{- with .Get "avatar_bg" }}{{ $avatarBg = . }}{{ end -}}
+  {{- with .Get "avatar_color" }}{{ $avatarColor = . }}{{ end -}}
+  {{- with .Get "dark_avatar_bg" }}{{ $darkAvatarBg = . }}{{ end -}}
+  {{- with .Get "dark_avatar_color" }}{{ $darkAvatarColor = . }}{{ end -}}
+  {{- if isset .Params "own" -}}
+    {{- $rawOwn := printf "%v" (.Get "own") -}}
+    {{- $own = eq (lower $rawOwn) "true" -}}
+  {{- end -}}
+{{- end -}}
+
+{{- $avatarSrc := "" -}}
+{{- if $avatar -}}
+  {{- $avatarSrc = $avatar -}}
+  {{- $url := urls.Parse $avatar -}}
+  {{- if and (not $url.IsAbs) (not $url.Host) $url.Path -}}
+    {{- if hasPrefix $url.Path "/" -}}
+      {{- $avatarSrc = $avatar | relURL -}}
+    {{- else -}}
+      {{- with .Page.Resources.GetMatch (strings.TrimPrefix "./" $url.Path) -}}
+        {{- $avatarSrc = .RelPermalink -}}
+      {{- else -}}
+        {{- $avatarSrc = $avatar | relURL -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+
+{{- $fallbackLabel := $initials -}}
+{{- if and (not $avatarSrc) (not $fallbackLabel) -}}
+  {{- $runes := split (strings.TrimSpace $name) "" -}}
+  {{- if gt (len $runes) 0 -}}
+    {{- $fallbackLabel = upper (index $runes 0) -}}
+  {{- else -}}
+    {{- $fallbackLabel = "?" -}}
+  {{- end -}}
+{{- end -}}
+
+{{- $avatarStyles := slice -}}
+{{- with $avatarBg }}{{ $avatarStyles = $avatarStyles | append (printf "--chat-avatar-bg-custom: %s" .) }}{{ end -}}
+{{- with $avatarColor }}{{ $avatarStyles = $avatarStyles | append (printf "--chat-avatar-color-custom: %s" .) }}{{ end -}}
+{{- with $darkAvatarBg }}{{ $avatarStyles = $avatarStyles | append (printf "--chat-avatar-dark-bg-custom: %s" .) }}{{ end -}}
+{{- with $darkAvatarColor }}{{ $avatarStyles = $avatarStyles | append (printf "--chat-avatar-dark-color-custom: %s" .) }}{{ end -}}
+{{- $avatarStyleAttr := delimit $avatarStyles "; " -}}
+
+{{- $headingId := printf "chat-speaker-%d" .Ordinal -}}
+{{- $rendered := .Inner | strings.TrimSpace | .Page.RenderString (dict "display" "block") -}}
+
+<section class="chat-turn{{ if $own }} chat-own{{ end }}" aria-labelledby="{{ $headingId }}">
+  <div class="chat-speaker">
+    <span class="chat-avatar" aria-hidden="true"{{ with $theme }} data-theme="{{ . }}"{{ end }}{{ with $avatarStyleAttr }} style="{{ . | safeCSS }}"{{ end }}>
+      {{- if $avatarSrc -}}
+        <img src="{{ $avatarSrc | safeURL }}" alt="" width="36" height="36" loading="lazy" decoding="async">
+      {{- else -}}
+        <span class="chat-avatar-text">{{ $fallbackLabel }}</span>
+      {{- end -}}
+    </span>
+    <div class="chat-speaker-meta">
+      <div class="chat-speaker-heading">
+        <span class="chat-speaker-name" id="{{ $headingId }}">{{ $name }}</span>
+        {{- with $time }} <time class="chat-speaker-time">{{ . }}</time>{{ end }}
+      </div>
+      {{- with $role }}
+      <span class="chat-speaker-role">{{ . }}</span>
+      {{- end }}
+    </div>
+  </div>
+  <div class="chat-bubbles">
+    {{ $rendered }}
+  </div>
+</section>

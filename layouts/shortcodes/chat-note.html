@@ -1,0 +1,3 @@
+<div class="chat-note">
+  {{ .Inner | strings.TrimSpace | .Page.RenderString (dict "display" "inline") }}
+</div>

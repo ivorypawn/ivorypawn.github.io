@@ -6,8 +6,28 @@
     <description>Recent content in Blogs on HideOut</description>
     <generator>Hugo -- 0.138.0</generator>
     <language>ja-jp</language>
-    <lastBuildDate>Sun, 13 Sep 2026 18:19:59 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 01:32:03 +0900</lastBuildDate>
     <atom:link href="https://ivorypawn.github.io/blog/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>チャットログ形式記事</title>
+      <link>https://ivorypawn.github.io/blog/2026-12-22/</link>
+      <pubDate>Tue, 22 Dec 2026 01:32:03 +0900</pubDate>
+      <guid>https://ivorypawn.github.io/blog/2026-12-22/</guid>
+      <description>&lt;p&gt;シンプルなチャットログライク記事テンプレートを生成した。&lt;/p&gt;
+&lt;hr&gt;
+&lt;section class=&#34;chat-turn chat-own&#34; aria-labelledby=&#34;chat-speaker-0&#34;&gt;
+  &lt;div class=&#34;chat-speaker&#34;&gt;
+    &lt;span class=&#34;chat-avatar&#34; aria-hidden=&#34;true&#34;&gt;&lt;img src=&#34;https://ivorypawn.github.io/profile.png&#34; alt=&#34;&#34; width=&#34;36&#34; height=&#34;36&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&lt;/span&gt;
+    &lt;div class=&#34;chat-speaker-meta&#34;&gt;
+      &lt;div class=&#34;chat-speaker-heading&#34;&gt;
+        &lt;span class=&#34;chat-speaker-name&#34; id=&#34;chat-speaker-0&#34;&gt;Takahashi&lt;/span&gt;
+      &lt;/div&gt;
+      &lt;span class=&#34;chat-speaker-role&#34;&gt;Author&lt;/span&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;chat-bubbles&#34;&gt;
+    &lt;p&gt;最初のメッセージです。空行で段落を分けると、それぞれの段落が個別の吹き出しになります。&lt;/p&gt;</description>
+    </item>
     <item>
       <title>2026 Club Cup Shogi Team Tournament Report</title>
       <link>https://ivorypawn.github.io/blog/2026-09-13/en/</link>
@@ -293,7 +313,7 @@
 &lt;p&gt;$$
 \begin{align*}
 a  &amp;amp;= b  &amp;amp; c  &amp;amp;= d  &amp;amp; e  &amp;amp;= f \\\
-a&amp;rsquo; &amp;amp;= b&amp;rsquo; &amp;amp; c&amp;rsquo; &amp;amp;= d&amp;rsquo; &amp;amp; e&amp;rsquo; &amp;amp;= f&#39;
+a&amp;rsquo; &amp;amp;= b&amp;rsquo; &amp;amp; c&amp;rsquo; &amp;amp;= d&amp;rsquo; &amp;amp; e&amp;rsquo; &amp;amp;= f&amp;rsquo;
 \end{align*}
 $$&lt;/p&gt;</description>
     </item>

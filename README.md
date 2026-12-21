@@ -28,9 +28,22 @@ hugo server
 If using the project-local Windows executable:
 
 ```powershell
+.\.tools\hugo\hugo.exe new --kind chat blog/yyyy-mm-dd/index.md
 .\.tools\hugo\hugo.exe
 .\.tools\hugo\hugo.exe server --renderToMemory
 ```
+
+### Chat-log article template
+
+Create a chat-log style article using the `chat` archetype (`archetypes/chat.md`):
+
+```powershell
+.\.tools\hugo\hugo.exe new --kind chat blog/yyyy-mm-dd/index.md
+```
+
+- Set `layout: "chat"` and define reusable `speakers` in front matter (`name`, `role`, `avatar`, `initials`, `theme`, `own`, or custom `avatar_bg` / `avatar_color` / `dark_avatar_bg` / `dark_avatar_color`).
+- Write turns with `{{< chat-turn speaker="me" >}}...{{< /chat-turn >}}` (or shorthand `{{< chat-turn "me" >}}`). Blank lines split paragraphs into separate bubbles.
+- Use `{{< chat-note >}}...{{< /chat-note >}}` for scene breaks or annotations, and `{{< chat-bubble >}}...{{< /chat-bubble >}}` inside a turn to keep multiple Markdown blocks in a single bubble.
 
 If `hugo version` still reports an older Chocolatey installation, update it
 from an administrator PowerShell:
