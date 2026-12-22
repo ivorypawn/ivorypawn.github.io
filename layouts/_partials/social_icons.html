@@ -1,0 +1,10 @@
+<div class="social-icons" style="padding-bottom: 0px;" {{ with .align }}align="{{ . }}"{{- end }}>
+    {{- range site.Params.socialIcons }}
+    {{- $icon_name := ( trim .name " " | lower ) }}
+    <a style="border-bottom: none;" href="{{ trim .url " " | safeURL }}" rel="me"
+        title="{{ (.title | default .name) | title }}"
+        {{- if eq $icon_name "linkedin" }} data-proofer-ignore{{- end }}>
+        {{ partial "svg.html" . }}
+    </a>
+    {{- end }}
+</div>

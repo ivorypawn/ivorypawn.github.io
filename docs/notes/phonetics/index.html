@@ -1,12 +1,10 @@
 <!DOCTYPE html>
-<html lang="ja" dir="auto">
+<html lang="ja" dir="auto" data-theme="dark">
 
 <head><meta charset="utf-8">
-<meta http-equiv="X-UA-Compatible" content="IE=edge">
-<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="index, follow">
 <title>発音に関する覚書 | HideOut</title>
-<meta name="keywords" content="英語学習">
 <meta name="description" content="前置き
 将棋の動画を収録する前から，英語の発音を矯正したいとは思っていた．最近引っ越した結果，近所で海外の旅行客を助ける機会が増えて，想像以上にいまの自分がダメなことに危機感を覚えたのもある．発音への自信のなさは，会話への消極性にもつながる．">
 <meta name="author" content="">
@@ -16,9 +14,7 @@
 <link rel="icon" type="image/png" sizes="16x16" href="https://ivorypawn.github.io/favicon-16x16.png">
 <link rel="icon" type="image/png" sizes="32x32" href="https://ivorypawn.github.io/favicon-32x32.png">
 <link rel="apple-touch-icon" href="https://ivorypawn.github.io/apple-touch-icon.png">
-<link rel="mask-icon" href="https://ivorypawn.github.io/safari-pinned-tab.svg">
 <meta name="theme-color" content="#2e2e33">
-<meta name="msapplication-TileColor" content="#2e2e33">
 <link rel="alternate" hreflang="ja" href="https://ivorypawn.github.io/notes/phonetics/">
 <noscript>
     <style>
@@ -29,6 +25,12 @@
 
     </style>
 </noscript>
+<script>
+    if (localStorage.getItem("pref-theme") === "light") {
+        document.querySelector("html").dataset.theme = 'light';
+    }
+
+</script>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.15.3/dist/katex.min.css" integrity="sha384-KiWOvVjnN8qwAZbuQyWDIbfCLFhLXNETzBQjA/92pIowpC0d2O3nppDGQVgwd2nB" crossorigin="anonymous">
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.15.3/dist/katex.min.js" integrity="sha384-0fdwu/T/EQMsQlrHCCHoH10pkPLlKA1jL5dFyUOvB3lfeT2540/2g6YgSi2BL14p" crossorigin="anonymous"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.15.3/dist/contrib/auto-render.min.js" integrity="sha384-+XBljXPPiv+OzfbB3cVmLHf4hdUFHlWNZN5spNQ7rmHTXpd7WvJum6fIACpNNfIR" crossorigin="anonymous"
@@ -36,15 +38,12 @@
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         renderMathInElement(document.body, {
-          
-          
           delimiters: [
               {left: '$$', right: '$$', display: true},
               {left: '$', right: '$', display: false},
               {left: '\\(', right: '\\)', display: false},
               {left: '\\[', right: '\\]', display: true}
           ],
-          
           throwOnError : false
         });
     });
@@ -52,10 +51,8 @@
 
 
 
-
 <style>
     @media screen and (min-width: 769px) {
-         
         .post-content input[type="checkbox"]:checked ~ label > img {
             transform: scale(1.6);
             cursor: zoom-out;
@@ -77,14 +74,14 @@
   <meta property="og:site_name" content="HideOut">
   <meta property="og:title" content="発音に関する覚書">
   <meta property="og:description" content="前置き 将棋の動画を収録する前から，英語の発音を矯正したいとは思っていた．最近引っ越した結果，近所で海外の旅行客を助ける機会が増えて，想像以上にいまの自分がダメなことに危機感を覚えたのもある．発音への自信のなさは，会話への消極性にもつながる．">
-  <meta property="og:locale" content="ja-jp">
+  <meta property="og:locale" content="ja_jp">
   <meta property="og:type" content="article">
     <meta property="article:section" content="notes">
     <meta property="article:tag" content="英語学習">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="発音に関する覚書">
-<meta name="twitter:description" content="前置き
-将棋の動画を収録する前から，英語の発音を矯正したいとは思っていた．最近引っ越した結果，近所で海外の旅行客を助ける機会が増えて，想像以上にいまの自分がダメなことに危機感を覚えたのもある．発音への自信のなさは，会話への消極性にもつながる．">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="発音に関する覚書">
+  <meta name="twitter:description" content="前置き 将棋の動画を収録する前から，英語の発音を矯正したいとは思っていた．最近引っ越した結果，近所で海外の旅行客を助ける機会が増えて，想像以上にいまの自分がダメなことに危機感を覚えたのもある．発音への自信のなさは，会話への消極性にもつながる．">
 
 
 <script type="application/ld+json">
@@ -137,27 +134,19 @@
 }
 </script>
 </head>
-
-<body class=" dark" id="top">
-<script>
-    if (localStorage.getItem("pref-theme") === "light") {
-        document.body.classList.remove('dark')
-    }
-
-</script>
-
-<header class="header">
-    <nav class="nav">
+<body id="top">
+    <header class="header">
+    <nav class="header-nav">
         <div class="logo">
             <a href="https://ivorypawn.github.io/" accesskey="h" title="HideOut (Alt + H)">HideOut</a>
             <div class="logo-switches">
-                <button id="theme-toggle" accesskey="t" title="(Alt + T)">
-                    <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                <button id="theme-toggle" class="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
+                    <svg class="moon" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round">
                         <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
                     </svg>
-                    <svg id="sun" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                    <svg class="sun" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round">
                         <circle cx="12" cy="12" r="5"></circle>
@@ -171,11 +160,9 @@
                         <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
                     </svg>
                 </button>
-                <ul class="lang-switch"><li>|</li>
-                </ul>
             </div>
         </div>
-        <ul id="menu">
+        <ul id="menu" class="menu">
             <li>
                 <a href="https://ivorypawn.github.io/blog/" title="blog">
                     <span>blog</span>
@@ -204,17 +191,15 @@
     </h1>
     <div class="post-meta">
 
+
+
 </div>
-  </header>
+  </header><details class="toc side left" open>
+    <summary accesskey="c" title="(Alt + C)">
+        <span class="title">Table of Contents</span>
+    </summary>
 
-  
-<div class="toc side left">
-    <details open>
-        <summary accesskey="c" title="(Alt + C)">
-            <span class="details">Table of Contents</span>
-        </summary>
-
-        <div class="inner"><nav id="TableOfContents">
+    <div class="inner"><nav id="TableOfContents">
   <ul>
     <li><a href="#前置き">前置き</a></li>
     <li><a href="#参考資料">参考資料</a></li>
@@ -240,15 +225,10 @@
     <li><a href="#所感">所感</a></li>
   </ul>
 </nav>
-        </div>
-    </details>
-</div>
-
-
-
-
+    </div>
+</details>
  
-  <div class="post-content"><h2 id="前置き">前置き<a hidden class="anchor" aria-hidden="true" href="#前置き">#</a></h2>
+  <div class="post-content md-content"><h2 id="前置き">前置き<a hidden class="anchor" aria-hidden="true" href="#前置き">#</a></h2>
 <p>将棋の動画を収録する前から，英語の発音を矯正したいとは思っていた．最近引っ越した結果，近所で海外の旅行客を助ける機会が増えて，想像以上にいまの自分がダメなことに危機感を覚えたのもある．発音への自信のなさは，会話への消極性にもつながる．</p>
 <p>私と似たような人も多いと思うが，英語の発音についてこれまで見たことのある記述は，たとえば次のようなものだった：</p>
 <ul>
@@ -297,19 +277,11 @@
 <p>このほか緊張，長短で弁別されることもある．</p>
 <blockquote>
 <p>
-
-
-
-
-    
     <input type="checkbox" id="zoomCheck-70aae" hidden>
     <label for="zoomCheck-70aae">
         <img class="zoomCheck" loading="lazy" decoding="async"
-            src="https://ivorypawn.github.io/notes/phonetics/00.PNG" alt=""
-            
-             />
+            src="https://ivorypawn.github.io/notes/phonetics/00.PNG" alt="" />
     </label>
-
 
 （国際音声記号 2020 改訂版）</p>
 </blockquote>
@@ -324,37 +296,21 @@
 <p>下図のように，母音四辺形は断面図上のボトルネックに大まかに対応する．チャート上の距離は口腔内の実際の距離とは関係なく，聴覚上の印象に基づく．</p>
 <blockquote>
 <p>
-
-
-
-
-    
     <input type="checkbox" id="zoomCheck-ce268" hidden>
     <label for="zoomCheck-ce268">
         <img class="zoomCheck" loading="lazy" decoding="async"
-            src="https://ivorypawn.github.io/notes/phonetics/02_.png" alt=""
-            
-             />
+            src="https://ivorypawn.github.io/notes/phonetics/02_.png" alt="" />
     </label>
-
 
 <a href="https://ja.wikipedia.org/wiki/%E6%AF%8D%E9%9F%B3">母音</a> (Wikipedia)</p>
 </blockquote>
 <blockquote>
 <p>
-
-
-
-
-    
     <input type="checkbox" id="zoomCheck-eb912" hidden>
     <label for="zoomCheck-eb912">
         <img class="zoomCheck" loading="lazy" decoding="async"
-            src="https://ivorypawn.github.io/notes/phonetics/01_.png" alt=""
-            
-             />
+            src="https://ivorypawn.github.io/notes/phonetics/01_.png" alt="" />
     </label>
-
 
 <a href="https://en.wikipedia.org/wiki/Vowel">Vowel</a> (Wikipedia)</p>
 </blockquote>
@@ -362,19 +318,11 @@
 <h3 id="日本語の母音">日本語の母音<a hidden class="anchor" aria-hidden="true" href="#日本語の母音">#</a></h3>
 <blockquote>
 <p>
-
-
-
-
-    
     <input type="checkbox" id="zoomCheck-b8359" hidden>
     <label for="zoomCheck-b8359">
         <img class="zoomCheck" loading="lazy" decoding="async"
-            src="https://ivorypawn.github.io/notes/phonetics/03_.png" alt=""
-            
-             />
+            src="https://ivorypawn.github.io/notes/phonetics/03_.png" alt="" />
     </label>
-
 
 <a href="https://youtu.be/7905IhIa1oY?si=DJkZkHMeAzBAwdz7">母音を理屈で理解する【音声学入門講座】</a> (Youtube)</p>
 </blockquote>
@@ -506,19 +454,11 @@
 <h3 id="一覧">一覧<a hidden class="anchor" aria-hidden="true" href="#一覧">#</a></h3>
 <blockquote>
 <p>
-
-
-
-
-    
     <input type="checkbox" id="zoomCheck-927ca" hidden>
     <label for="zoomCheck-927ca">
         <img class="zoomCheck" loading="lazy" decoding="async"
-            src="https://ivorypawn.github.io/notes/phonetics/04_a.png" alt=""
-            
-             />
+            src="https://ivorypawn.github.io/notes/phonetics/04_a.png" alt="" />
     </label>
-
 
 <a href="https://youtu.be/7905IhIa1oY?si=DJkZkHMeAzBAwdz7">母音を理屈で理解する【音声学入門講座】</a> (Youtube)</p>
 </blockquote>
@@ -535,12 +475,10 @@
 <nav class="paginav">
   <a class="prev" href="https://ivorypawn.github.io/notes/map/">
     <span class="title">« Prev</span>
-    <br>
     <span>連想コンテナ覚書 (C&#43;&#43;)</span>
   </a>
   <a class="next" href="https://ivorypawn.github.io/notes/translation/">
     <span class="title">Next »</span>
-    <br>
     <span>将棋関連対訳例文仮安置所</span>
   </a>
 </nav>
@@ -550,39 +488,65 @@
     </main>
     
 <footer class="footer">
-    <span>&copy; 2026 <a href="https://ivorypawn.github.io/">HideOut</a></span>
+        <span>&copy; 2026 <a href="https://ivorypawn.github.io/">HideOut</a></span> · 
+
+    
+    
     <span>
         Powered by
-        <a href="https://gohugo.io/">Hugo</a> &
-        <a href="https://github.com/adityatelange/hugo-PaperMod/">PaperMod</a>
+        <a href="https://gohugo.io/?utm_source=papermod" rel="noopener" target="_blank">Hugo</a> &
+        <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
     </span>
 </footer>
-<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link" id="top-link" accesskey="g">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" fill="currentColor">
-        <path d="M12 6H0l6-6z" />
+<a href="#top" id="top-link" class="top-link hidden" aria-label="go to top" title="Go to Top (Alt + G)" accesskey="g">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevrons-up">
+        <polyline points="17 11 12 6 7 11"></polyline>
+        <polyline points="17 18 12 13 7 18"></polyline>
     </svg>
 </a>
 
 <script>
-    let menu = document.getElementById('menu')
+    let menu = document.getElementById('menu');
     if (menu) {
-        menu.scrollLeft = localStorage.getItem("menu-scroll-position");
-        menu.onscroll = function () {
-            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+        
+        const scrollPosition = localStorage.getItem("menu-scroll-position");
+        if (scrollPosition) {
+            menu.scrollLeft = parseInt(scrollPosition, 10);
         }
+        
+        
+        let menuScrollTimeout;
+        menu.addEventListener("scroll", function () {
+            clearTimeout(menuScrollTimeout);
+            menuScrollTimeout = setTimeout(function () {
+                localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+            }, 150);
+        }, { passive: true });
     }
 
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener("click", function (e) {
-            e.preventDefault();
             var id = this.getAttribute("href").substr(1);
+            const target = document.querySelector(`[id='${decodeURIComponent(id)}']`);
+            
+            if (!target) {
+                return;
+            }
+            e.preventDefault();
             if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
+                target.scrollIntoView({
                     behavior: "smooth"
                 });
             } else {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
+                target.scrollIntoView();
             }
+            
+            
+            if (target.tabIndex < 0 && !target.hasAttribute("tabindex")) {
+                target.setAttribute("tabindex", "-1");
+            }
+            target.focus({ preventScroll: true });
             if (id === "top") {
                 history.replaceState(null, null, " ");
             } else {
@@ -593,25 +557,31 @@
 
 </script>
 <script>
-    var mybutton = document.getElementById("top-link");
-    window.onscroll = function () {
-        if (document.body.scrollTop > 800 || document.documentElement.scrollTop > 800) {
-            mybutton.style.visibility = "visible";
-            mybutton.style.opacity = "1";
-        } else {
-            mybutton.style.visibility = "hidden";
-            mybutton.style.opacity = "0";
+    var toplink = document.getElementById("top-link");
+    var scrollTicking = false;
+    
+    window.addEventListener("scroll", function () {
+        if (scrollTicking) {
+            return;
         }
-    };
+        scrollTicking = true;
+        requestAnimationFrame(function () {
+            const scrollThreshold = window.innerHeight;
+            const shown = document.body.scrollTop > scrollThreshold || document.documentElement.scrollTop > scrollThreshold;
+            toplink.classList.toggle("hidden", !shown);
+            scrollTicking = false;
+        });
+    }, { passive: true });
 
 </script>
 <script>
     document.getElementById("theme-toggle").addEventListener("click", () => {
-        if (document.body.className.includes("dark")) {
-            document.body.classList.remove('dark');
+        const html = document.querySelector("html");
+        if (html.dataset.theme === "dark") {
+            html.dataset.theme = 'light';
             localStorage.setItem("pref-theme", 'light');
         } else {
-            document.body.classList.add('dark');
+            html.dataset.theme = 'dark';
             localStorage.setItem("pref-theme", 'dark');
         }
     })

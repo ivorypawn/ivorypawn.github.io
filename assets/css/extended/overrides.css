@@ -1,0 +1,165 @@
+/* Site-wide PaperMod overrides */
+
+:root {
+    --main-width: 800px;
+    --carolina_blue: #4B9CD3;
+    /* #99e6d0 with HSL lightness inverted (75.1% -> 24.9%). */
+    --kifu-color: #196650;
+}
+
+:root[data-theme="dark"] {
+    --kifu-color: #99e6d0;
+}
+
+/* Fixes scrollbar on Safari */
+::-webkit-scrollbar {
+    background: var(--theme);
+}
+
+/* Hover accent color */
+a:hover,
+svg:hover,
+.pagination a:hover,
+.footer a:hover,
+.top-link:hover,
+.post-tags a:hover,
+.post-entry:hover .entry-header h2,
+.post-entry:hover header.entry-header,
+h3.archive-entry-title:has(+ * + a.entry-link:hover) {
+    color: var(--carolina_blue);
+}
+
+a.anchor:hover {
+    color: var(--carolina_blue) !important;
+}
+
+/* Sticky header and anchor scroll offset */
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: var(--theme);
+}
+
+.post-content [id] {
+    scroll-margin-top: calc(var(--header-height) + var(--gap));
+}
+
+.menu .active {
+    color: var(--carolina_blue);
+}
+
+/* Footer */
+.footer a {
+    text-decoration: none;
+}
+
+/* Page header & list entries */
+.page-header h1 {
+    margin: 0 0 10px;
+}
+
+.entry-isdraft {
+    font-size: 14px;
+    color: var(--secondary);
+}
+
+.entry-cover img {
+    pointer-events: none;
+}
+
+/* Post content typography & code blocks */
+.md-content h1 {
+    font-size: 38px;
+}
+
+.md-content h3 {
+    font-size: 29px;
+}
+
+.md-content h4 {
+    font-size: 26px;
+}
+
+.md-content h5 {
+    font-size: 23px;
+}
+
+.md-content h6 {
+    font-size: 20px;
+}
+
+/* Preserve Chroma code block colors */
+.md-content .highlight:not(table) {
+    background: unset !important;
+}
+
+.md-content pre code {
+    display: block;
+    background: unset !important;
+}
+
+/* Pagination nav */
+.paginav span:hover:not(.title) {
+    text-decoration: none;
+}
+
+/* Table of Contents */
+.toc a:hover {
+    text-decoration: none;
+}
+
+@media screen and (min-width: 1350px) {
+    details.toc.side {
+        position: fixed;
+        top: 118px;
+        z-index: 1;
+        max-height: calc(100% - 150px);
+        overflow: auto;
+        font-size: 0.8em;
+    }
+
+    details.toc.side::-webkit-scrollbar-thumb {
+        border: 5px solid var(--code-bg);
+    }
+
+    details.toc.side.left {
+        left: 15px;
+        width: 235px;
+        margin-right: 15px;
+    }
+
+    details.toc.side.right {
+        right: 15px;
+        width: 265px;
+    }
+
+    details.toc.side summary {
+        padding: 0.4rem 0.9rem;
+    }
+
+    details.toc.side .inner {
+        margin: 0;
+        padding: 0.4rem 0.8rem 0.6rem 1.6rem;
+    }
+
+    details.toc.side ul {
+        margin: 0;
+        padding: 0;
+    }
+
+    details.toc.side li ul {
+        margin-inline-start: 16px;
+    }
+
+    details.toc.side li a {
+        line-height: 1.5em;
+        padding: 3px 5px;
+        border-radius: 5px;
+        display: block;
+    }
+
+    details.toc.side li a.active {
+        color: var(--carolina_blue);
+    }
+}

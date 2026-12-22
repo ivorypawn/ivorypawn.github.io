@@ -1,12 +1,10 @@
 <!DOCTYPE html>
-<html lang="ja" dir="auto">
+<html lang="ja" dir="auto" data-theme="dark">
 
 <head><meta charset="utf-8">
-<meta http-equiv="X-UA-Compatible" content="IE=edge">
-<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="index, follow">
 <title>最適輸送問題覚書 | HideOut</title>
-<meta name="keywords" content="Machine Learning">
 <meta name="description" content="資料
 基本的なところは佐藤竜馬先生の『最適輸送の理論とアルゴリズム』で勉強している．読んだ資料や活用事例，参加したオンライン勉強会へのリンクなど．">
 <meta name="author" content="">
@@ -16,9 +14,7 @@
 <link rel="icon" type="image/png" sizes="16x16" href="https://ivorypawn.github.io/favicon-16x16.png">
 <link rel="icon" type="image/png" sizes="32x32" href="https://ivorypawn.github.io/favicon-32x32.png">
 <link rel="apple-touch-icon" href="https://ivorypawn.github.io/apple-touch-icon.png">
-<link rel="mask-icon" href="https://ivorypawn.github.io/safari-pinned-tab.svg">
 <meta name="theme-color" content="#2e2e33">
-<meta name="msapplication-TileColor" content="#2e2e33">
 <link rel="alternate" hreflang="ja" href="https://ivorypawn.github.io/notes/optimal-transport/">
 <noscript>
     <style>
@@ -29,6 +25,12 @@
 
     </style>
 </noscript>
+<script>
+    if (localStorage.getItem("pref-theme") === "light") {
+        document.querySelector("html").dataset.theme = 'light';
+    }
+
+</script>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.15.3/dist/katex.min.css" integrity="sha384-KiWOvVjnN8qwAZbuQyWDIbfCLFhLXNETzBQjA/92pIowpC0d2O3nppDGQVgwd2nB" crossorigin="anonymous">
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.15.3/dist/katex.min.js" integrity="sha384-0fdwu/T/EQMsQlrHCCHoH10pkPLlKA1jL5dFyUOvB3lfeT2540/2g6YgSi2BL14p" crossorigin="anonymous"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.15.3/dist/contrib/auto-render.min.js" integrity="sha384-+XBljXPPiv+OzfbB3cVmLHf4hdUFHlWNZN5spNQ7rmHTXpd7WvJum6fIACpNNfIR" crossorigin="anonymous"
@@ -36,15 +38,12 @@
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         renderMathInElement(document.body, {
-          
-          
           delimiters: [
               {left: '$$', right: '$$', display: true},
               {left: '$', right: '$', display: false},
               {left: '\\(', right: '\\)', display: false},
               {left: '\\[', right: '\\]', display: true}
           ],
-          
           throwOnError : false
         });
     });
@@ -52,10 +51,8 @@
 
 
 
-
 <style>
     @media screen and (min-width: 769px) {
-         
         .post-content input[type="checkbox"]:checked ~ label > img {
             transform: scale(1.6);
             cursor: zoom-out;
@@ -77,14 +74,14 @@
   <meta property="og:site_name" content="HideOut">
   <meta property="og:title" content="最適輸送問題覚書">
   <meta property="og:description" content="資料 基本的なところは佐藤竜馬先生の『最適輸送の理論とアルゴリズム』で勉強している．読んだ資料や活用事例，参加したオンライン勉強会へのリンクなど．">
-  <meta property="og:locale" content="ja-jp">
+  <meta property="og:locale" content="ja_jp">
   <meta property="og:type" content="article">
     <meta property="article:section" content="notes">
     <meta property="article:tag" content="Machine Learning">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="最適輸送問題覚書">
-<meta name="twitter:description" content="資料
-基本的なところは佐藤竜馬先生の『最適輸送の理論とアルゴリズム』で勉強している．読んだ資料や活用事例，参加したオンライン勉強会へのリンクなど．">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="最適輸送問題覚書">
+  <meta name="twitter:description" content="資料 基本的なところは佐藤竜馬先生の『最適輸送の理論とアルゴリズム』で勉強している．読んだ資料や活用事例，参加したオンライン勉強会へのリンクなど．">
 
 
 <script type="application/ld+json">
@@ -117,7 +114,7 @@
   "keywords": [
     "Machine Learning"
   ],
-  "articleBody": "資料 基本的なところは佐藤竜馬先生の『最適輸送の理論とアルゴリズム』で勉強している．読んだ資料や活用事例，参加したオンライン勉強会へのリンクなど．\n輸送問題を近似的に行列計算で解く（機械学習への応用つき） ネットワークフロー問題たちの関係を俯瞰する グラフからコミュニティ構造を抽出する 〜リッチフローによるグラフの時間発展〜 最適輸送の計算アルゴリズムの研究動向 0x セミナー第 3 回『最適輸送の情報科学における進展』 最適輸送の使いかた 最適輸送の解きかた 第 8 回ザッピングセミナー『Kullback-Leibler ダイバージェンスの良さについて考える』 板書スタイルのセミナーだった．資料の二次配布はダメとのこと．\nRelaxation of optimal transport problem via strictly convex functions New characterizations of log-concavity 輸送問題の定式化 離散的な最適輸送問題は線形計画問題クラスに入る．したがって主問題と双対問題を考えることができる（変数の数と拘束条件の数がスワップする）．\n線形計画問題はソルバ (CPLEX など) に投げれば解けるが $O(n^3\\log n)$ かかる．また「最適輸送の答えが小さくなるような配置を見つけたい」のように，べつの最適化の中に最適輸送を組み込むときには，問題の最適化の性質を知っておく必要がある．\n上記 0x セミナーで横井先生に尋ねたところ，タスクによるが，NLP で最適輸送を使うときは $n$ が $30$ くらいのことが多いため，ソルバにとりあえず投げてみることが多いとのこと．\n主問題 $n$ 軒の工場．工場 $i$ は $a_i\\geq 0$ の在庫をもつ $m$ 軒の店舗．店舗 $j$ は $b_j\\geq 0$ の需要がある 在庫の総数と需要の総数は等しい：$\\displaystyle \\sum_{i=1}^{n} a_{i}=\\sum_{j=1}^{m} b_{j}$ 工場 $i$ から店舗 $j$ への商品 1 つあたりの輸送コストは $C_{ij}$ 工場 $i$ から店舗 $j$ への商品の輸送量は $P_{ij}\\geq 0$ このとき，全店舗の需要を満たしつつ輸送コストの和を最小化する（カップリング）行列 $P=(P_{ij})$ を決定せよ： $$ \\begin{aligned} \\text{argmin} \\sum_{i=1}^{n}\\sum_{j=1}^{m} \u0026 C_{ij}P_{ij}, \\quad \\text{s.t.} \\: \\sum_{i=1}^{n} P_{ij}=a_i, \\:\\sum_{j=1}^{m} P_{ij}=b_i \\end{aligned} $$\nなおセミナーで佐藤先生に尋ねたところ，輸送コストが輸送量に対して線形とは限らない条件への拡張もいくつか考えられているとのこと．たとえば凸関数や劣モジュラ性を満たす関数など．\n双対問題 外部の物流業者を考える．\n$a_i,b_j$ に関する条件は主問題と同様 業者は工場 $i$ から商品を単価 $f_i$ で引き取る 業者は店舗 $j$ まで商品を単価 $g_j$ で引き渡す このとき，工場・店舗を擁する企業が自社で輸送する最適コスト以下という条件で，物流業者の利益が最大化する $f, g$ を求めよ： $$ \\begin{aligned} \\text{argmax} \\sum_{i=1}^{n} a_{i} f_{i}+\\sum_{j=1}^{m} b_{j} g_{j}, \\quad \\text{s.t.}\\: f_{i}+g_{j} \\leq C_{i j}. \\end{aligned} $$\n諸性質 双対問題について，$(f_{1}, \\cdots, f_{n}, g_{1}, \\cdots, g_{n})$ が最適解なら，$x\\in\\mathbb{R}$ について $\\left(f_{1}+x, \\cdots, f_{n}+x, g_{1}-x, \\cdots, g_{m}-x\\right)$ は最適解 次を満たす主問題の実行可能解 $X$ と双対問題の実行可能解 $f,g$ が存在する（強双対性）： $$\\displaystyle\\sum_{i=1}^{n} a_{i} f_{i}+\\sum_{j=1}^{m} b_{j} g_{j}=\\sum_{i=1}^{n} \\sum_{j=1}^{m} C_{i j} P_{i j}$$ 強双対性によって，主問題と双対問題の最適値が一致することが示される $\\leq$ がつねに成り立つことは容易に示せる（弱双対性）．逆は若干面倒 定義：主問題の実行可能解 $P$ に対して双対問題の実行可能解 $f,g$ が次を満たすとき 相補的 であるという：$P_{ij}\u003e0$ ならば $f_i+g_j=C_{ij}$ 相補的であることと $P$ と $f,g$ がそれぞれの最適解であることは同値 定義：$f_i+g_j=C_{ij}$ が成り立つ組 $(i,j)$ を タイト，$f_i+g_j",
+  "articleBody": "資料 基本的なところは佐藤竜馬先生の『最適輸送の理論とアルゴリズム』で勉強している．読んだ資料や活用事例，参加したオンライン勉強会へのリンクなど．\n輸送問題を近似的に行列計算で解く（機械学習への応用つき） ネットワークフロー問題たちの関係を俯瞰する グラフからコミュニティ構造を抽出する 〜リッチフローによるグラフの時間発展〜 最適輸送の計算アルゴリズムの研究動向 0x セミナー第 3 回『最適輸送の情報科学における進展』 最適輸送の使いかた 最適輸送の解きかた 第 8 回ザッピングセミナー『Kullback-Leibler ダイバージェンスの良さについて考える』 板書スタイルのセミナーだった．資料の二次配布はダメとのこと．\nRelaxation of optimal transport problem via strictly convex functions New characterizations of log-concavity 輸送問題の定式化 離散的な最適輸送問題は線形計画問題クラスに入る．したがって主問題と双対問題を考えることができる（変数の数と拘束条件の数がスワップする）．\n線形計画問題はソルバ (CPLEX など) に投げれば解けるが $O(n^3\\log n)$ かかる．また「最適輸送の答えが小さくなるような配置を見つけたい」のように，べつの最適化の中に最適輸送を組み込むときには，問題の最適化の性質を知っておく必要がある．\n上記 0x セミナーで横井先生に尋ねたところ，タスクによるが，NLP で最適輸送を使うときは $n$ が $30$ くらいのことが多いため，ソルバにとりあえず投げてみることが多いとのこと．\n主問題 $n$ 軒の工場．工場 $i$ は $a_i\\geq 0$ の在庫をもつ $m$ 軒の店舗．店舗 $j$ は $b_j\\geq 0$ の需要がある 在庫の総数と需要の総数は等しい：$\\displaystyle \\sum_{i=1}^{n} a_{i}=\\sum_{j=1}^{m} b_{j}$ 工場 $i$ から店舗 $j$ への商品 1 つあたりの輸送コストは $C_{ij}$ 工場 $i$ から店舗 $j$ への商品の輸送量は $P_{ij}\\geq 0$ このとき，全店舗の需要を満たしつつ輸送コストの和を最小化する（カップリング）行列 $P=(P_{ij})$ を決定せよ： $$ \\begin{aligned} \\text{argmin} \\sum_{i=1}^{n}\\sum_{j=1}^{m} \u0026 C_{ij}P_{ij}, \\quad \\text{s.t.} \\: \\sum_{i=1}^{n} P_{ij}=a_i, \\:\\sum_{j=1}^{m} P_{ij}=b_i \\end{aligned} $$\nなおセミナーで佐藤先生に尋ねたところ，輸送コストが輸送量に対して線形とは限らない条件への拡張もいくつか考えられているとのこと．たとえば凸関数や劣モジュラ性を満たす関数など．\n双対問題 外部の物流業者を考える．\n$a_i,b_j$ に関する条件は主問題と同様 業者は工場 $i$ から商品を単価 $f_i$ で引き取る 業者は店舗 $j$ まで商品を単価 $g_j$ で引き渡す このとき，工場・店舗を擁する企業が自社で輸送する最適コスト以下という条件で，物流業者の利益が最大化する $f, g$ を求めよ： $$ \\begin{aligned} \\text{argmax} \\sum_{i=1}^{n} a_{i} f_{i}+\\sum_{j=1}^{m} b_{j} g_{j}, \\quad \\text{s.t.}\\: f_{i}+g_{j} \\leq C_{i j}. \\end{aligned} $$\n諸性質 双対問題について，$(f_{1}, \\cdots, f_{n}, g_{1}, \\cdots, g_{n})$ が最適解なら，$x\\in\\mathbb{R}$ について $\\left(f_{1}+x, \\cdots, f_{n}+x, g_{1}-x, \\cdots, g_{m}-x\\right)$ は最適解 次を満たす主問題の実行可能解 $X$ と双対問題の実行可能解 $f,g$ が存在する（強双対性）： $$\\displaystyle\\sum_{i=1}^{n} a_{i} f_{i}+\\sum_{j=1}^{m} b_{j} g_{j}=\\sum_{i=1}^{n} \\sum_{j=1}^{m} C_{i j} P_{i j}$$ 強双対性によって，主問題と双対問題の最適値が一致することが示される $\\leq$ がつねに成り立つことは容易に示せる（弱双対性）．逆は若干面倒 定義：主問題の実行可能解 $P$ に対して双対問題の実行可能解 $f,g$ が次を満たすとき 相補的 であるという：$P_{ij}\u003e0$ ならば $f_i+g_j=C_{ij}$ 相補的であることと $P$ と $f,g$ がそれぞれの最適解であることは同値 定義：$f_i+g_j=C_{ij}$ が成り立つ組 $(i,j)$ を タイト，$f_i+g_j\u003cC_{ij}$ が成り立つ組 $(i,j)$ を ルーズ とよぶ $g’_j:=-g_j$ とする．双対問題は $f$ が回収価格，$g’$ が店舗での引き取りコストとみなせる．$f,g’$ を同じ空間に埋め込んで紐で結んだとき，紐がピンと張るときがタイト，たわんでいるときがルーズであると直観的に解釈可能 cf. 最適輸送の解き方，双対問題の話題 3: 双対問題の物理的イメージ (p.137~) (Under Construction)\nネットワークシンプレックス法 ハンガリアン法 Sinkhorn-Knopp アルゴリズム なぜ凸緩和するのか ニューラルネットワークによる推定 定式化 Wasserstein 距離 Wasserstein GAN スライス法 活用事例 ",
   "wordCount" : "1527",
   "inLanguage": "ja",
   "datePublished": "0001-01-01T00:00:00Z",
@@ -137,27 +134,19 @@
 }
 </script>
 </head>
-
-<body class=" dark" id="top">
-<script>
-    if (localStorage.getItem("pref-theme") === "light") {
-        document.body.classList.remove('dark')
-    }
-
-</script>
-
-<header class="header">
-    <nav class="nav">
+<body id="top">
+    <header class="header">
+    <nav class="header-nav">
         <div class="logo">
             <a href="https://ivorypawn.github.io/" accesskey="h" title="HideOut (Alt + H)">HideOut</a>
             <div class="logo-switches">
-                <button id="theme-toggle" accesskey="t" title="(Alt + T)">
-                    <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                <button id="theme-toggle" class="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
+                    <svg class="moon" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round">
                         <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
                     </svg>
-                    <svg id="sun" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                    <svg class="sun" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round">
                         <circle cx="12" cy="12" r="5"></circle>
@@ -171,11 +160,9 @@
                         <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
                     </svg>
                 </button>
-                <ul class="lang-switch"><li>|</li>
-                </ul>
             </div>
         </div>
-        <ul id="menu">
+        <ul id="menu" class="menu">
             <li>
                 <a href="https://ivorypawn.github.io/blog/" title="blog">
                     <span>blog</span>
@@ -204,22 +191,20 @@
     </h1>
     <div class="post-meta">
 
+
+
 </div>
-  </header>
+  </header><details class="toc side left" open>
+    <summary accesskey="c" title="(Alt + C)">
+        <span class="title">Table of Contents</span>
+    </summary>
 
-  
-<div class="toc side left">
-    <details open>
-        <summary accesskey="c" title="(Alt + C)">
-            <span class="details">Table of Contents</span>
-        </summary>
-
-        <div class="inner"><nav id="TableOfContents">
+    <div class="inner"><nav id="TableOfContents">
   <ul>
     <li><a href="#資料">資料</a>
       <ul>
-        <li><a href="#0x-セミナー第-3-回最適輸送の情報科学における進展httpssitesgooglecomviewuda-0x-seminarhome0x03"><a href="https://sites.google.com/view/uda-0x-seminar/home/0x03">0x セミナー第 3 回『最適輸送の情報科学における進展』</a></a></li>
-        <li><a href="#第-8-回ザッピングセミナーkullback-leibler-ダイバージェンスの良さについて考えるhttpszappingseminarconnpasscomevent214404"><a href="https://zappingseminar.connpass.com/event/214404/">第 8 回ザッピングセミナー『Kullback-Leibler ダイバージェンスの良さについて考える』</a></a></li>
+        <li><a href="#0x-セミナー第-3-回最適輸送の情報科学における進展">0x セミナー第 3 回『最適輸送の情報科学における進展』</a></li>
+        <li><a href="#第-8-回ザッピングセミナーkullback-leibler-ダイバージェンスの良さについて考える">第 8 回ザッピングセミナー『Kullback-Leibler ダイバージェンスの良さについて考える』</a></li>
       </ul>
     </li>
     <li><a href="#輸送問題の定式化">輸送問題の定式化</a>
@@ -250,15 +235,10 @@
     <li><a href="#活用事例">活用事例</a></li>
   </ul>
 </nav>
-        </div>
-    </details>
-</div>
-
-
-
-
+    </div>
+</details>
  
-  <div class="post-content"><h2 id="資料">資料<a hidden class="anchor" aria-hidden="true" href="#資料">#</a></h2>
+  <div class="post-content md-content"><h2 id="資料">資料<a hidden class="anchor" aria-hidden="true" href="#資料">#</a></h2>
 <p>基本的なところは佐藤竜馬先生の『最適輸送の理論とアルゴリズム』で勉強している．読んだ資料や活用事例，参加したオンライン勉強会へのリンクなど．</p>
 <ul>
 <li><a href="https://theory-and-me.hatenablog.com/entry/2021/05/09/181435">輸送問題を近似的に行列計算で解く（機械学習への応用つき）</a></li>
@@ -266,12 +246,12 @@
 <li><a href="https://zenn.dev/lotz/articles/eebd7ea4d1fe776f1f66">グラフからコミュニティ構造を抽出する 〜リッチフローによるグラフの時間発展〜</a></li>
 <li><a href="https://www.slideshare.net/KentaroOhno1/ss-241141892">最適輸送の計算アルゴリズムの研究動向</a></li>
 </ul>
-<h3 id="0x-セミナー第-3-回最適輸送の情報科学における進展httpssitesgooglecomviewuda-0x-seminarhome0x03"><a href="https://sites.google.com/view/uda-0x-seminar/home/0x03">0x セミナー第 3 回『最適輸送の情報科学における進展』</a><a hidden class="anchor" aria-hidden="true" href="#0x-セミナー第-3-回最適輸送の情報科学における進展httpssitesgooglecomviewuda-0x-seminarhome0x03">#</a></h3>
+<h3 id="0x-セミナー第-3-回最適輸送の情報科学における進展"><a href="https://sites.google.com/view/uda-0x-seminar/home/0x03">0x セミナー第 3 回『最適輸送の情報科学における進展』</a><a hidden class="anchor" aria-hidden="true" href="#0x-セミナー第-3-回最適輸送の情報科学における進展">#</a></h3>
 <ul>
 <li><a href="https://speakerdeck.com/eumesy/how-to-leverage-optimal-transport">最適輸送の使いかた</a></li>
 <li><a href="https://speakerdeck.com/joisino/zui-shi-shu-song-nojie-kifang">最適輸送の解きかた</a></li>
 </ul>
-<h3 id="第-8-回ザッピングセミナーkullback-leibler-ダイバージェンスの良さについて考えるhttpszappingseminarconnpasscomevent214404"><a href="https://zappingseminar.connpass.com/event/214404/">第 8 回ザッピングセミナー『Kullback-Leibler ダイバージェンスの良さについて考える』</a><a hidden class="anchor" aria-hidden="true" href="#第-8-回ザッピングセミナーkullback-leibler-ダイバージェンスの良さについて考えるhttpszappingseminarconnpasscomevent214404">#</a></h3>
+<h3 id="第-8-回ザッピングセミナーkullback-leibler-ダイバージェンスの良さについて考える"><a href="https://zappingseminar.connpass.com/event/214404/">第 8 回ザッピングセミナー『Kullback-Leibler ダイバージェンスの良さについて考える』</a><a hidden class="anchor" aria-hidden="true" href="#第-8-回ザッピングセミナーkullback-leibler-ダイバージェンスの良さについて考える">#</a></h3>
 <p>板書スタイルのセミナーだった．資料の二次配布はダメとのこと．</p>
 <ul>
 <li><a href="https://arxiv.org/abs/2102.07336">Relaxation of optimal transport problem via strictly convex functions</a></li>
@@ -356,12 +336,10 @@ $$\displaystyle\sum_{i=1}^{n} a_{i} f_{i}+\sum_{j=1}^{m} b_{j} g_{j}=\sum_{i=1}^
 <nav class="paginav">
   <a class="prev" href="https://ivorypawn.github.io/notes/translation/">
     <span class="title">« Prev</span>
-    <br>
     <span>将棋関連対訳例文仮安置所</span>
   </a>
   <a class="next" href="https://ivorypawn.github.io/notes/bayes/">
     <span class="title">Next »</span>
-    <br>
     <span>ベイズ推定覚書</span>
   </a>
 </nav>
@@ -371,39 +349,65 @@ $$\displaystyle\sum_{i=1}^{n} a_{i} f_{i}+\sum_{j=1}^{m} b_{j} g_{j}=\sum_{i=1}^
     </main>
     
 <footer class="footer">
-    <span>&copy; 2026 <a href="https://ivorypawn.github.io/">HideOut</a></span>
+        <span>&copy; 2026 <a href="https://ivorypawn.github.io/">HideOut</a></span> · 
+
+    
+    
     <span>
         Powered by
-        <a href="https://gohugo.io/">Hugo</a> &
-        <a href="https://github.com/adityatelange/hugo-PaperMod/">PaperMod</a>
+        <a href="https://gohugo.io/?utm_source=papermod" rel="noopener" target="_blank">Hugo</a> &
+        <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
     </span>
 </footer>
-<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link" id="top-link" accesskey="g">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" fill="currentColor">
-        <path d="M12 6H0l6-6z" />
+<a href="#top" id="top-link" class="top-link hidden" aria-label="go to top" title="Go to Top (Alt + G)" accesskey="g">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevrons-up">
+        <polyline points="17 11 12 6 7 11"></polyline>
+        <polyline points="17 18 12 13 7 18"></polyline>
     </svg>
 </a>
 
 <script>
-    let menu = document.getElementById('menu')
+    let menu = document.getElementById('menu');
     if (menu) {
-        menu.scrollLeft = localStorage.getItem("menu-scroll-position");
-        menu.onscroll = function () {
-            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+        
+        const scrollPosition = localStorage.getItem("menu-scroll-position");
+        if (scrollPosition) {
+            menu.scrollLeft = parseInt(scrollPosition, 10);
         }
+        
+        
+        let menuScrollTimeout;
+        menu.addEventListener("scroll", function () {
+            clearTimeout(menuScrollTimeout);
+            menuScrollTimeout = setTimeout(function () {
+                localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+            }, 150);
+        }, { passive: true });
     }
 
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener("click", function (e) {
-            e.preventDefault();
             var id = this.getAttribute("href").substr(1);
+            const target = document.querySelector(`[id='${decodeURIComponent(id)}']`);
+            
+            if (!target) {
+                return;
+            }
+            e.preventDefault();
             if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
+                target.scrollIntoView({
                     behavior: "smooth"
                 });
             } else {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
+                target.scrollIntoView();
             }
+            
+            
+            if (target.tabIndex < 0 && !target.hasAttribute("tabindex")) {
+                target.setAttribute("tabindex", "-1");
+            }
+            target.focus({ preventScroll: true });
             if (id === "top") {
                 history.replaceState(null, null, " ");
             } else {
@@ -414,25 +418,31 @@ $$\displaystyle\sum_{i=1}^{n} a_{i} f_{i}+\sum_{j=1}^{m} b_{j} g_{j}=\sum_{i=1}^
 
 </script>
 <script>
-    var mybutton = document.getElementById("top-link");
-    window.onscroll = function () {
-        if (document.body.scrollTop > 800 || document.documentElement.scrollTop > 800) {
-            mybutton.style.visibility = "visible";
-            mybutton.style.opacity = "1";
-        } else {
-            mybutton.style.visibility = "hidden";
-            mybutton.style.opacity = "0";
+    var toplink = document.getElementById("top-link");
+    var scrollTicking = false;
+    
+    window.addEventListener("scroll", function () {
+        if (scrollTicking) {
+            return;
         }
-    };
+        scrollTicking = true;
+        requestAnimationFrame(function () {
+            const scrollThreshold = window.innerHeight;
+            const shown = document.body.scrollTop > scrollThreshold || document.documentElement.scrollTop > scrollThreshold;
+            toplink.classList.toggle("hidden", !shown);
+            scrollTicking = false;
+        });
+    }, { passive: true });
 
 </script>
 <script>
     document.getElementById("theme-toggle").addEventListener("click", () => {
-        if (document.body.className.includes("dark")) {
-            document.body.classList.remove('dark');
+        const html = document.querySelector("html");
+        if (html.dataset.theme === "dark") {
+            html.dataset.theme = 'light';
             localStorage.setItem("pref-theme", 'light');
         } else {
-            document.body.classList.add('dark');
+            html.dataset.theme = 'dark';
             localStorage.setItem("pref-theme", 'dark');
         }
     })

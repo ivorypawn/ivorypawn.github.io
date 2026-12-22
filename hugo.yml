@@ -3,7 +3,7 @@ baseURL: "https://ivorypawn.github.io/"
 canonifyurls: true
 publishDir: "docs"
 
-languageCode: "ja-jp"
+locale: "ja-jp"
 defaultContentLanguage: "ja"
 hasCJKLanguage: true
 

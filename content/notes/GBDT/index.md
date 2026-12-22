@@ -24,8 +24,8 @@ GBDT は決定木の列の推定を統合（boosting）することで高精度�
 
 ## GBDT をちゃんと理解しようと思ったきっかけ
 
-{{<tweet user="mamas16k" id="1508001575603949568">}}
-{{<tweet user="yoshimasaizaki" id="1508047490095857667">}}
+{{<x user="mamas16k" id="1508001575603949568">}}
+{{<x user="yoshimasaizaki" id="1508047490095857667">}}
 
 ## 内容
 

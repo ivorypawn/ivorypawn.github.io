@@ -1,15 +1,13 @@
 <!DOCTYPE html>
-<html lang="ja" dir="auto">
+<html lang="ja" dir="auto" data-theme="dark">
 
 <head><meta charset="utf-8">
-<meta http-equiv="X-UA-Compatible" content="IE=edge">
-<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="index, follow">
 <title>Intrinsic Triangulations | HideOut</title>
-<meta name="keywords" content="論文読み, Geometry Processing">
 <meta name="description" content="
-      
-    
+			
+		
 
 概要
 離散微分幾何学者 Keenan Crane 先生のメッシュ 内在表現 関連論文を読んだまとめ。
@@ -21,9 +19,7 @@
 <link rel="icon" type="image/png" sizes="16x16" href="https://ivorypawn.github.io/favicon-16x16.png">
 <link rel="icon" type="image/png" sizes="32x32" href="https://ivorypawn.github.io/favicon-32x32.png">
 <link rel="apple-touch-icon" href="https://ivorypawn.github.io/apple-touch-icon.png">
-<link rel="mask-icon" href="https://ivorypawn.github.io/safari-pinned-tab.svg">
 <meta name="theme-color" content="#2e2e33">
-<meta name="msapplication-TileColor" content="#2e2e33">
 <link rel="alternate" hreflang="ja" href="https://ivorypawn.github.io/notes/intrinsic-triangulations/">
 <noscript>
     <style>
@@ -34,6 +30,12 @@
 
     </style>
 </noscript>
+<script>
+    if (localStorage.getItem("pref-theme") === "light") {
+        document.querySelector("html").dataset.theme = 'light';
+    }
+
+</script>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.15.3/dist/katex.min.css" integrity="sha384-KiWOvVjnN8qwAZbuQyWDIbfCLFhLXNETzBQjA/92pIowpC0d2O3nppDGQVgwd2nB" crossorigin="anonymous">
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.15.3/dist/katex.min.js" integrity="sha384-0fdwu/T/EQMsQlrHCCHoH10pkPLlKA1jL5dFyUOvB3lfeT2540/2g6YgSi2BL14p" crossorigin="anonymous"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.15.3/dist/contrib/auto-render.min.js" integrity="sha384-+XBljXPPiv+OzfbB3cVmLHf4hdUFHlWNZN5spNQ7rmHTXpd7WvJum6fIACpNNfIR" crossorigin="anonymous"
@@ -41,15 +43,12 @@
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         renderMathInElement(document.body, {
-          
-          
           delimiters: [
               {left: '$$', right: '$$', display: true},
               {left: '$', right: '$', display: false},
               {left: '\\(', right: '\\)', display: false},
               {left: '\\[', right: '\\]', display: true}
           ],
-          
           throwOnError : false
         });
     });
@@ -57,10 +56,8 @@
 
 
 
-
 <style>
     @media screen and (min-width: 769px) {
-         
         .post-content input[type="checkbox"]:checked ~ label > img {
             transform: scale(1.6);
             cursor: zoom-out;
@@ -81,21 +78,17 @@
 <meta property="og:url" content="https://ivorypawn.github.io/notes/intrinsic-triangulations/">
   <meta property="og:site_name" content="HideOut">
   <meta property="og:title" content="Intrinsic Triangulations">
-  <meta property="og:description" content=" 概要 離散微分幾何学者 Keenan Crane 先生のメッシュ 内在表現 関連論文を読んだまとめ。
+  <meta property="og:description" content="概要 離散微分幾何学者 Keenan Crane 先生のメッシュ 内在表現 関連論文を読んだまとめ。
 3D モデルの（位相的）三角形分割 $T$ を、メッシュの頂点、エッジ、フェースの組 $(V,E,F)$ で表記する。各頂点をインデックス $i\in V$ で表し、エッジとフェースはそれぞれ $ij\in E, ijk\in F$ などと表すことにする。通常、メッシュのデータ表現は、おもに頂点座標 $\mathbf{f}: V \rightarrow \mathbb{R}^{3}$ と頂点間の接続を表すリストを用いる（e.g. Halfedge, Signed incidence matrices, Gluing map）。以下この表現を 外在表現 と呼ぶ。">
-  <meta property="og:locale" content="ja-jp">
+  <meta property="og:locale" content="ja_jp">
   <meta property="og:type" content="article">
     <meta property="article:section" content="notes">
     <meta property="article:tag" content="論文読み">
     <meta property="article:tag" content="Geometry Processing">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Intrinsic Triangulations">
-<meta name="twitter:description" content="
-      
-    
 
-概要
-離散微分幾何学者 Keenan Crane 先生のメッシュ 内在表現 関連論文を読んだまとめ。
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Intrinsic Triangulations">
+  <meta name="twitter:description" content="概要 離散微分幾何学者 Keenan Crane 先生のメッシュ 内在表現 関連論文を読んだまとめ。
 3D モデルの（位相的）三角形分割 $T$ を、メッシュの頂点、エッジ、フェースの組 $(V,E,F)$ で表記する。各頂点をインデックス $i\in V$ で表し、エッジとフェースはそれぞれ $ij\in E, ijk\in F$ などと表すことにする。通常、メッシュのデータ表現は、おもに頂点座標 $\mathbf{f}: V \rightarrow \mathbb{R}^{3}$ と頂点間の接続を表すリストを用いる（e.g. Halfedge, Signed incidence matrices, Gluing map）。以下この表現を 外在表現 と呼ぶ。">
 
 
@@ -149,27 +142,19 @@
 }
 </script>
 </head>
-
-<body class=" dark" id="top">
-<script>
-    if (localStorage.getItem("pref-theme") === "light") {
-        document.body.classList.remove('dark')
-    }
-
-</script>
-
-<header class="header">
-    <nav class="nav">
+<body id="top">
+    <header class="header">
+    <nav class="header-nav">
         <div class="logo">
             <a href="https://ivorypawn.github.io/" accesskey="h" title="HideOut (Alt + H)">HideOut</a>
             <div class="logo-switches">
-                <button id="theme-toggle" accesskey="t" title="(Alt + T)">
-                    <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                <button id="theme-toggle" class="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
+                    <svg class="moon" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round">
                         <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
                     </svg>
-                    <svg id="sun" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                    <svg class="sun" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round">
                         <circle cx="12" cy="12" r="5"></circle>
@@ -183,11 +168,9 @@
                         <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
                     </svg>
                 </button>
-                <ul class="lang-switch"><li>|</li>
-                </ul>
             </div>
         </div>
-        <ul id="menu">
+        <ul id="menu" class="menu">
             <li>
                 <a href="https://ivorypawn.github.io/blog/" title="blog">
                     <span>blog</span>
@@ -216,17 +199,15 @@
     </h1>
     <div class="post-meta">
 
+
+
 </div>
-  </header>
+  </header><details class="toc side left" open>
+    <summary accesskey="c" title="(Alt + C)">
+        <span class="title">Table of Contents</span>
+    </summary>
 
-  
-<div class="toc side left">
-    <details open>
-        <summary accesskey="c" title="(Alt + C)">
-            <span class="details">Table of Contents</span>
-        </summary>
-
-        <div class="inner"><nav id="TableOfContents">
+    <div class="inner"><nav id="TableOfContents">
   <ul>
     <li><a href="#概要">概要</a></li>
     <li><a href="#読んだやつ">読んだやつ</a>
@@ -239,56 +220,31 @@
     <li><a href="#intrinsic-geometry-edge-flip">Intrinsic Geometry, Edge Flip</a></li>
   </ul>
 </nav>
-        </div>
-    </details>
-</div>
-
-
-
-
- 
-  <div class="post-content">
-
-    
-    <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
-      <iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="allowfullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/gcRDdYrgOhg?autoplay=0&controls=1&end=0&loop=0&mute=0&start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"
-      ></iframe>
     </div>
+</details>
+ 
+  <div class="post-content md-content"><div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+			<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/gcRDdYrgOhg?autoplay=0&amp;controls=1&amp;end=0&amp;loop=0&amp;mute=0&amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"></iframe>
+		</div>
 
 <h2 id="概要">概要<a hidden class="anchor" aria-hidden="true" href="#概要">#</a></h2>
 <p>離散微分幾何学者 <a href="https://www.cs.cmu.edu/~kmcrane/">Keenan Crane</a> 先生のメッシュ <strong>内在表現</strong> 関連論文を読んだまとめ。</p>
 <p>3D モデルの（位相的）三角形分割 $T$ を、メッシュの頂点、エッジ、フェースの組 $(V,E,F)$ で表記する。各頂点をインデックス $i\in V$ で表し、エッジとフェースはそれぞれ $ij\in E, ijk\in F$ などと表すことにする。通常、メッシュのデータ表現は、おもに頂点座標 $\mathbf{f}: V \rightarrow \mathbb{R}^{3}$ と頂点間の接続を表すリストを用いる（e.g. Halfedge, Signed incidence matrices, Gluing map）。以下この表現を <strong>外在表現</strong> と呼ぶ。</p>
 <p><strong>内在表現</strong> は、エッジ長 $\ell: E \rightarrow \mathbb{R}_{&gt;0}$ と接続関係を用いる。ただし任意の $ijk\in F$ について $\ell$ の像は三角不等式をつねに満たす、つまり 2 次元的に展開可能であるものとする。$\ell_{ij}$ は外在表現によって定まるメッシュの $i,j$ 間の測地線長である。</p>
 <p>
-
-
-
-
-    
     <input type="checkbox" id="zoomCheck-fe07e" hidden>
     <label for="zoomCheck-fe07e">
         <img class="zoomCheck" loading="lazy" decoding="async"
-            src="https://ivorypawn.github.io/notes/intrinsic-triangulations/01.png" alt=""
-            
-             />
+            src="https://ivorypawn.github.io/notes/intrinsic-triangulations/01.png" alt="" />
     </label>
-
 </p>
 <p>メッシュの外在／内在表現は、連続的な曲面の埋め込み写像による表現と多様体としての表現の対比になぞらえられる。</p>
 <p>
-
-
-
-
-    
     <input type="checkbox" id="zoomCheck-d9b6f" hidden>
     <label for="zoomCheck-d9b6f">
         <img class="zoomCheck" loading="lazy" decoding="async"
-            src="https://ivorypawn.github.io/notes/intrinsic-triangulations/02.png" alt=""
-            
-             />
+            src="https://ivorypawn.github.io/notes/intrinsic-triangulations/02.png" alt="" />
     </label>
-
 </p>
 <p>内在表現は剛体変換などに関する自由度があり、また本来のジオメトリももはや明らかではないが、ジオメトリを保持したままメッシュを最適化できる特性がある。また外在表現における既知のアルゴリズムの多くがそのまま適用できる。</p>
 <h2 id="読んだやつ">読んだやつ<a hidden class="anchor" aria-hidden="true" href="#読んだやつ">#</a></h2>
@@ -322,69 +278,37 @@
 <li>任意の頂点 $i\in V$ を含むフェース全体がエッジ連結している</li>
 </ul>
 <p>
-
-
-
-
-    
     <input type="checkbox" id="zoomCheck-f2179" hidden>
     <label for="zoomCheck-f2179">
         <img class="zoomCheck" loading="lazy" decoding="async"
-            src="https://ivorypawn.github.io/notes/intrinsic-triangulations/03.png#center" alt=""
-            
-             />
+            src="https://ivorypawn.github.io/notes/intrinsic-triangulations/03.png#center" alt="" />
     </label>
-
 </p>
 <p>$T$ の任意のエッジの向きが consistent のとき（<em>i.e.</em> halfedge で整合的に表現できる）、$T$ は <strong>向きづけ可能</strong> という。
 
-
-
-
-
-    
     <input type="checkbox" id="zoomCheck-ddc29" hidden>
     <label for="zoomCheck-ddc29">
         <img class="zoomCheck" loading="lazy" decoding="async"
-            src="https://ivorypawn.github.io/notes/intrinsic-triangulations/04.png#center" alt=""
-            
-             />
+            src="https://ivorypawn.github.io/notes/intrinsic-triangulations/04.png#center" alt="" />
     </label>
-
 
 以下しばらく、メッシュは manifold かつ向きづけ可能と仮定する。後ほど non-manifold なメッシュや向きづけ不可能なメッシュ、点群に対して、いくつかの手法が拡張できることを見る。</p>
 <h2 id="δ-複体">Δ-複体<a hidden class="anchor" aria-hidden="true" href="#δ-複体">#</a></h2>
-<p><strong>Δ-複体</strong> は単体複体を拡張した概念で、各要素は重複した頂点をもつことができる。定義は <a href="#%E8%AA%AD%E3%82%93%E3%81%A0%E3%82%84%E3%81%A4">資料</a> 7. Section 2.1 など。
+<p><strong>Δ-複体</strong> は単体複体を拡張した概念で、各要素は重複した頂点をもつことができる。定義は <a href="https://ivorypawn.github.io/notes/intrinsic-triangulations/#%E8%AA%AD%E3%82%93%E3%81%A0%E3%82%84%E3%81%A4">資料</a> 7. Section 2.1 など。
 
-
-
-
-
-    
     <input type="checkbox" id="zoomCheck-ecb49" hidden>
     <label for="zoomCheck-ecb49">
         <img class="zoomCheck" loading="lazy" decoding="async"
-            src="https://ivorypawn.github.io/notes/intrinsic-triangulations/05.png#center" alt=""
-            
-             />
+            src="https://ivorypawn.github.io/notes/intrinsic-triangulations/05.png#center" alt="" />
     </label>
-
 </p>
 <p>Δ-複体の頂点の次数を、接続するエッジ数で定義する。頂点に接続するエッジの集合を走査し、エッジの両端点が異なるときはそれぞれに $+1$、同じときは $+2$ する。展開図上では単一のエッジが複数回描かれる可能性があることに注意する。
 
-
-
-
-
-    
     <input type="checkbox" id="zoomCheck-82000" hidden>
     <label for="zoomCheck-82000">
         <img class="zoomCheck" loading="lazy" decoding="async"
-            src="https://ivorypawn.github.io/notes/intrinsic-triangulations/06.png#center" alt=""
-            
-             />
+            src="https://ivorypawn.github.io/notes/intrinsic-triangulations/06.png#center" alt="" />
     </label>
-
 </p>
 <p>隣接行列でΔ-複体を表現すると、トポロジーはもはや一意に定まらない。そのほか、単体複体のときは直感的には自明であったいくつかの性質が、Δ-複体において非自明となることがある。</p>
 <h2 id="intrinsic-geometry-edge-flip">Intrinsic Geometry, Edge Flip<a hidden class="anchor" aria-hidden="true" href="#intrinsic-geometry-edge-flip">#</a></h2>
@@ -401,12 +325,10 @@
 <nav class="paginav">
   <a class="prev" href="https://ivorypawn.github.io/notes/monte-carlo-geometry-processing/">
     <span class="title">« Prev</span>
-    <br>
     <span>Monte Carlo Geometry Processing</span>
   </a>
   <a class="next" href="https://ivorypawn.github.io/notes/gbdt/">
     <span class="title">Next »</span>
-    <br>
     <span>GBDT</span>
   </a>
 </nav>
@@ -416,39 +338,65 @@
     </main>
     
 <footer class="footer">
-    <span>&copy; 2026 <a href="https://ivorypawn.github.io/">HideOut</a></span>
+        <span>&copy; 2026 <a href="https://ivorypawn.github.io/">HideOut</a></span> · 
+
+    
+    
     <span>
         Powered by
-        <a href="https://gohugo.io/">Hugo</a> &
-        <a href="https://github.com/adityatelange/hugo-PaperMod/">PaperMod</a>
+        <a href="https://gohugo.io/?utm_source=papermod" rel="noopener" target="_blank">Hugo</a> &
+        <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
     </span>
 </footer>
-<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link" id="top-link" accesskey="g">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" fill="currentColor">
-        <path d="M12 6H0l6-6z" />
+<a href="#top" id="top-link" class="top-link hidden" aria-label="go to top" title="Go to Top (Alt + G)" accesskey="g">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevrons-up">
+        <polyline points="17 11 12 6 7 11"></polyline>
+        <polyline points="17 18 12 13 7 18"></polyline>
     </svg>
 </a>
 
 <script>
-    let menu = document.getElementById('menu')
+    let menu = document.getElementById('menu');
     if (menu) {
-        menu.scrollLeft = localStorage.getItem("menu-scroll-position");
-        menu.onscroll = function () {
-            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+        
+        const scrollPosition = localStorage.getItem("menu-scroll-position");
+        if (scrollPosition) {
+            menu.scrollLeft = parseInt(scrollPosition, 10);
         }
+        
+        
+        let menuScrollTimeout;
+        menu.addEventListener("scroll", function () {
+            clearTimeout(menuScrollTimeout);
+            menuScrollTimeout = setTimeout(function () {
+                localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+            }, 150);
+        }, { passive: true });
     }
 
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener("click", function (e) {
-            e.preventDefault();
             var id = this.getAttribute("href").substr(1);
+            const target = document.querySelector(`[id='${decodeURIComponent(id)}']`);
+            
+            if (!target) {
+                return;
+            }
+            e.preventDefault();
             if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
+                target.scrollIntoView({
                     behavior: "smooth"
                 });
             } else {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
+                target.scrollIntoView();
             }
+            
+            
+            if (target.tabIndex < 0 && !target.hasAttribute("tabindex")) {
+                target.setAttribute("tabindex", "-1");
+            }
+            target.focus({ preventScroll: true });
             if (id === "top") {
                 history.replaceState(null, null, " ");
             } else {
@@ -459,25 +407,31 @@
 
 </script>
 <script>
-    var mybutton = document.getElementById("top-link");
-    window.onscroll = function () {
-        if (document.body.scrollTop > 800 || document.documentElement.scrollTop > 800) {
-            mybutton.style.visibility = "visible";
-            mybutton.style.opacity = "1";
-        } else {
-            mybutton.style.visibility = "hidden";
-            mybutton.style.opacity = "0";
+    var toplink = document.getElementById("top-link");
+    var scrollTicking = false;
+    
+    window.addEventListener("scroll", function () {
+        if (scrollTicking) {
+            return;
         }
-    };
+        scrollTicking = true;
+        requestAnimationFrame(function () {
+            const scrollThreshold = window.innerHeight;
+            const shown = document.body.scrollTop > scrollThreshold || document.documentElement.scrollTop > scrollThreshold;
+            toplink.classList.toggle("hidden", !shown);
+            scrollTicking = false;
+        });
+    }, { passive: true });
 
 </script>
 <script>
     document.getElementById("theme-toggle").addEventListener("click", () => {
-        if (document.body.className.includes("dark")) {
-            document.body.classList.remove('dark');
+        const html = document.querySelector("html");
+        if (html.dataset.theme === "dark") {
+            html.dataset.theme = 'light';
             localStorage.setItem("pref-theme", 'light');
         } else {
-            document.body.classList.add('dark');
+            html.dataset.theme = 'dark';
             localStorage.setItem("pref-theme", 'dark');
         }
     })

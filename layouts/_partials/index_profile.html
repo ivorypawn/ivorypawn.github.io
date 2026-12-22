@@ -7,10 +7,7 @@
             {{- $img = resources.Get .imageUrl }}
         {{- end }}
         {{- if $img }}
-            {{- $processableFormats := (slice "jpg" "jpeg" "png" "tif" "bmp" "gif") -}}
-            {{- if hugo.IsExtended -}}
-                {{- $processableFormats = $processableFormats | append "webp" -}}
-            {{- end -}}
+            {{- $processableFormats := (slice "jpg" "jpeg" "png" "tif" "bmp" "gif" "webp") -}}
             {{- $prod := (hugo.IsProduction | or (eq site.Params.env "production")) }}
             {{- if and (in $processableFormats $img.MediaType.SubType) (eq $prod true)}}
                 {{- if (not (and (not .imageHeight) (not .imageWidth))) }}
@@ -32,7 +29,7 @@
         {{- end }}
         <h1>{{ .title | default site.Title | markdownify }}</h1>
         <span>{{ .subtitle | markdownify }}</span>
-        {{- partial "social_icons.html" site.Params.socialIcons -}}
+        {{- partial "social_icons.html" -}}
 
         {{- with .buttons }}
         <div class="buttons">
@@ -57,7 +54,6 @@
         <div style="margin-right:auto; margin-left:auto; text-align: center; width: 170px; border: 1px solid #333333; border-radius: 10px; background-color: #F5F5EA">
             <a href="https://www.buymeacoffee.com/ivorypawn" style="color:#C2410C; font-size:smaller"><b>Buy me a coffee ☕</b></a>
         </div>
-        
     </div>
     {{- end}}
 </div>

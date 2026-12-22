@@ -13,8 +13,8 @@ Initialize the theme after cloning:
 git submodule update --init --recursive
 ```
 
-Use Hugo 0.138.0 (the version used to generate this site). PaperMod requires
-Hugo 0.125.7 or newer. Restart the server after installing the theme or changing
+Use Hugo 0.172.4 (the version used to generate this site). PaperMod requires
+Hugo 0.158.0 or newer. Restart the server after installing the theme or changing
 the Hugo executable.
 
 ```sh
@@ -49,6 +49,6 @@ If `hugo version` still reports an older Chocolatey installation, update it
 from an administrator PowerShell:
 
 ```powershell
-choco upgrade hugo --version=0.138.0 --yes
+choco upgrade hugo-extended --version=0.172.4 --yes
 hugo version
 ```

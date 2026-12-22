@@ -6,6 +6,11 @@
 
 {{- $pages := union .RegularPages .Sections }}
 
+{{- if .IsHome }}
+{{- $pages = partialCached "templates/_funcs/main-section-pages.html" . site.Language.Lang }}
+{{- $pages = where $pages "Params.hiddenInHomeList" "!=" "true"  }}
+{{- end }}
+
 {{- $paginator := .Paginate $pages }}
 
 {{- if not .IsHome | and .Title }}
@@ -32,6 +37,7 @@
   </div>
   {{- end }}
 
+  {{- if gt $paginator.TotalPages 1 }}
   <nav class="pagination">
     {{- if $paginator.HasPrev }}
     <a class="prev" href="{{ $paginator.Prev.URL | absURL }}">
@@ -49,20 +55,16 @@
     </a>
     {{- end }}
   </nav>
+  {{- end }}
 </header>
 {{- end }}
 
 {{- if .Content }}
-<div class="post-content">
+<div class="post-content md-content">
   {{- if not (.Param "disableAnchoredHeadings") }}
   {{- partial "anchored_headings.html" .Content -}}
   {{- else }}{{ .Content }}{{ end }}
 </div>
-{{- end }}
-
-{{- if .IsHome }}
-{{- $pages = where site.RegularPages "Type" "in" site.Params.mainSections }}
-{{- $pages = where $pages "Params.hiddenInHomeList" "!=" "true" }}
 {{- end }}
 
 {{- if and .IsHome site.Params.homeInfoParams (eq $paginator.PageNumber 1) }}
@@ -82,8 +84,8 @@
 {{- end }}
 
 <article class="{{ $class }}">
-  {{- $isHidden := (site.Params.cover.hidden | default site.Params.cover.hiddenInList) }}
-  {{- partial "cover.html" (dict "cxt" . "IsHome" true "isHidden" $isHidden) }}
+  {{- $isHidden := (.Param "cover.hiddenInList") | default (.Param "cover.hidden") | default false }}
+  {{- partial "cover.html" (dict "cxt" . "IsSingle" false "isHidden" $isHidden "isFirst" (eq $index 0)) }}
   <header class="entry-header">
     <h2>
       {{- .Title }}

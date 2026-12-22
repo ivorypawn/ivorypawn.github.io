@@ -1,12 +1,10 @@
 <!DOCTYPE html>
-<html lang="ja" dir="auto">
+<html lang="ja" dir="auto" data-theme="dark">
 
 <head><meta charset="utf-8">
-<meta http-equiv="X-UA-Compatible" content="IE=edge">
-<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="index, follow">
 <title>Japan Chess Classic 2023 レポート | HideOut</title>
-<meta name="keywords" content="Chess">
 <meta name="description" content="三宮で開催された ジャパンチェスクラシック 2023 に参加しました。印象に残った局（おもに敗局）を振り返ります。
 7/15 14:30 R3 Kojima, S (IM, JPN, 2335) - Takahashi, H (JPN, 1930) 1-0
 2 連勝後の R3 で IM 小島さんとマッチング。">
@@ -17,9 +15,7 @@
 <link rel="icon" type="image/png" sizes="16x16" href="https://ivorypawn.github.io/favicon-16x16.png">
 <link rel="icon" type="image/png" sizes="32x32" href="https://ivorypawn.github.io/favicon-32x32.png">
 <link rel="apple-touch-icon" href="https://ivorypawn.github.io/apple-touch-icon.png">
-<link rel="mask-icon" href="https://ivorypawn.github.io/safari-pinned-tab.svg">
 <meta name="theme-color" content="#2e2e33">
-<meta name="msapplication-TileColor" content="#2e2e33">
 <link rel="alternate" hreflang="ja" href="https://ivorypawn.github.io/blog/2023-07-22/">
 <noscript>
     <style>
@@ -30,6 +26,12 @@
 
     </style>
 </noscript>
+<script>
+    if (localStorage.getItem("pref-theme") === "light") {
+        document.querySelector("html").dataset.theme = 'light';
+    }
+
+</script>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.15.3/dist/katex.min.css" integrity="sha384-KiWOvVjnN8qwAZbuQyWDIbfCLFhLXNETzBQjA/92pIowpC0d2O3nppDGQVgwd2nB" crossorigin="anonymous">
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.15.3/dist/katex.min.js" integrity="sha384-0fdwu/T/EQMsQlrHCCHoH10pkPLlKA1jL5dFyUOvB3lfeT2540/2g6YgSi2BL14p" crossorigin="anonymous"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.15.3/dist/contrib/auto-render.min.js" integrity="sha384-+XBljXPPiv+OzfbB3cVmLHf4hdUFHlWNZN5spNQ7rmHTXpd7WvJum6fIACpNNfIR" crossorigin="anonymous"
@@ -37,15 +39,12 @@
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         renderMathInElement(document.body, {
-          
-          
           delimiters: [
               {left: '$$', right: '$$', display: true},
               {left: '$', right: '$', display: false},
               {left: '\\(', right: '\\)', display: false},
               {left: '\\[', right: '\\]', display: true}
           ],
-          
           throwOnError : false
         });
     });
@@ -53,10 +52,8 @@
 
 
 
-
 <style>
     @media screen and (min-width: 769px) {
-         
         .post-content input[type="checkbox"]:checked ~ label > img {
             transform: scale(1.6);
             cursor: zoom-out;
@@ -79,17 +76,17 @@
   <meta property="og:title" content="Japan Chess Classic 2023 レポート">
   <meta property="og:description" content="三宮で開催された ジャパンチェスクラシック 2023 に参加しました。印象に残った局（おもに敗局）を振り返ります。
 7/15 14:30 R3 Kojima, S (IM, JPN, 2335) - Takahashi, H (JPN, 1930) 1-0 2 連勝後の R3 で IM 小島さんとマッチング。">
-  <meta property="og:locale" content="ja-jp">
+  <meta property="og:locale" content="ja_jp">
   <meta property="og:type" content="article">
     <meta property="article:section" content="blog">
     <meta property="article:published_time" content="2023-07-22T06:11:56+09:00">
     <meta property="article:modified_time" content="2023-07-22T06:11:56+09:00">
     <meta property="article:tag" content="Chess">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Japan Chess Classic 2023 レポート">
-<meta name="twitter:description" content="三宮で開催された ジャパンチェスクラシック 2023 に参加しました。印象に残った局（おもに敗局）を振り返ります。
-7/15 14:30 R3 Kojima, S (IM, JPN, 2335) - Takahashi, H (JPN, 1930) 1-0
-2 連勝後の R3 で IM 小島さんとマッチング。">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Japan Chess Classic 2023 レポート">
+  <meta name="twitter:description" content="三宮で開催された ジャパンチェスクラシック 2023 に参加しました。印象に残った局（おもに敗局）を振り返ります。
+7/15 14:30 R3 Kojima, S (IM, JPN, 2335) - Takahashi, H (JPN, 1930) 1-0 2 連勝後の R3 で IM 小島さんとマッチング。">
 
 
 <script type="application/ld+json">
@@ -142,27 +139,19 @@
 }
 </script>
 </head>
-
-<body class=" dark" id="top">
-<script>
-    if (localStorage.getItem("pref-theme") === "light") {
-        document.body.classList.remove('dark')
-    }
-
-</script>
-
-<header class="header">
-    <nav class="nav">
+<body id="top">
+    <header class="header">
+    <nav class="header-nav">
         <div class="logo">
             <a href="https://ivorypawn.github.io/" accesskey="h" title="HideOut (Alt + H)">HideOut</a>
             <div class="logo-switches">
-                <button id="theme-toggle" accesskey="t" title="(Alt + T)">
-                    <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                <button id="theme-toggle" class="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
+                    <svg class="moon" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round">
                         <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
                     </svg>
-                    <svg id="sun" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                    <svg class="sun" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round">
                         <circle cx="12" cy="12" r="5"></circle>
@@ -176,11 +165,9 @@
                         <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
                     </svg>
                 </button>
-                <ul class="lang-switch"><li>|</li>
-                </ul>
             </div>
         </div>
-        <ul id="menu">
+        <ul id="menu" class="menu">
             <li>
                 <a href="https://ivorypawn.github.io/blog/" title="blog">
                     <span>blog</span>
@@ -207,49 +194,34 @@
     <h1 class="post-title">
       Japan Chess Classic 2023 レポート<sup><span class="entry-isdraft">&nbsp;&nbsp;[draft]</span></sup>
     </h1>
-    <div class="post-meta"><span title='2023-07-22 06:11:56 +0900 JST'>2023-07-22</span>
+    <div class="post-meta">
+
+<span title='2023-07-22T06:11:56+09:00'>2023-07-22</span>
 
 </div>
-  </header>
+  </header><details class="toc side left" open>
+    <summary accesskey="c" title="(Alt + C)">
+        <span class="title">Table of Contents</span>
+    </summary>
 
-  
-<div class="toc side left">
-    <details open>
-        <summary accesskey="c" title="(Alt + C)">
-            <span class="details">Table of Contents</span>
-        </summary>
-
-        <div class="inner"><nav id="TableOfContents">
+    <div class="inner"><nav id="TableOfContents">
   <ul>
     <li><a href="#715-1430-r3-kojima-s-im-jpn-2335---takahashi-h-jpn-1930-1-0">7/15 14:30 R3 Kojima, S (IM, JPN, 2335) - Takahashi, H (JPN, 1930) 1-0</a></li>
     <li><a href="#716-1430-r5-chen-m-chn-1749---takahashi-h-jpn-1930-1-0">7/16 14:30 R5 Chen, M (CHN, 1749) - Takahashi, H (JPN, 1930) 1-0</a></li>
   </ul>
 </nav>
-        </div>
-    </details>
-</div>
-
-
-
-
+    </div>
+</details>
  
-  <div class="post-content"><p>三宮で開催された <a href="https://japanchess.org/2023/03/japan-chess-classic_2023/">ジャパンチェスクラシック 2023</a> に参加しました。印象に残った局（おもに敗局）を振り返ります。</p>
+  <div class="post-content md-content"><p>三宮で開催された <a href="https://japanchess.org/2023/03/japan-chess-classic_2023/">ジャパンチェスクラシック 2023</a> に参加しました。印象に残った局（おもに敗局）を振り返ります。</p>
 <h2 id="715-1430-r3-kojima-s-im-jpn-2335---takahashi-h-jpn-1930-1-0">7/15 14:30 R3 Kojima, S (IM, JPN, 2335) - Takahashi, H (JPN, 1930) 1-0<a hidden class="anchor" aria-hidden="true" href="#715-1430-r3-kojima-s-im-jpn-2335---takahashi-h-jpn-1930-1-0">#</a></h2>
 <p>2 連勝後の R3 で IM 小島さんとマッチング。</p>
 <p>
-
-
-
-
-    
     <input type="checkbox" id="zoomCheck-06e80" hidden>
     <label for="zoomCheck-06e80">
         <img class="zoomCheck" loading="lazy" decoding="async"
-            src="https://ivorypawn.github.io/blog/2023-07-22/01.jpeg" alt=""
-            style="width: 400px; max-width: 100%; height: auto; display: block; margin: 1rem 0; margin-inline: auto;"
-             />
+            src="https://ivorypawn.github.io/blog/2023-07-22/01.jpeg" alt="" style="width: 400px; max-width: 100%; height: auto; display: block; margin: 1rem 0; margin-inline: auto;" />
     </label>
-
 </p>
 <p>KID, fianchetto, Panno Variation <strong>8&hellip; Na5</strong> の局面。詳しく調べてはいなかったものの、やりたい展開があった。それが <a href="https://youtu.be/QSAVnq40JdY">Levan Pantsulaia vs. Liren Ding, 2011</a>。ギャンビットからさらに 2 テンポダウンする Ding の構想は驚愕で、機会があれば試してみたいと思っていた。</p>
 <p>実戦は <strong>9. b3</strong> とここで分岐。この手は危うい気がして事前に考えていなかったが、小島さんが時間をおかず指されたので、これも定跡なのだろうと思った。あとで調べると前例が多数あり、この形を指すなら当然調べておくべきだった。</p>
@@ -260,19 +232,11 @@
 <p>中国の小学生？ レーティングは私より低いが、実力ははるかに上と感じた。実際に、今大会のパフォーマンスも高い。実力とレーティングにギャップがあるのは、急速に強くなる子どもによくあること。</p>
 <p>早々に見知らぬ変化になってしまい、形勢・消費時間ともにビハインドのなかどうにか持ちこたえて迎えた局面。</p>
 <p>
-
-
-
-
-    
     <input type="checkbox" id="zoomCheck-c2179" hidden>
     <label for="zoomCheck-c2179">
         <img class="zoomCheck" loading="lazy" decoding="async"
-            src="https://ivorypawn.github.io/blog/2023-07-22/02.jpeg" alt=""
-            style="width: 400px; max-width: 100%; height: auto; display: block; margin: 1rem 0; margin-inline: auto;"
-             />
+            src="https://ivorypawn.github.io/blog/2023-07-22/02.jpeg" alt="" style="width: 400px; max-width: 100%; height: auto; display: block; margin: 1rem 0; margin-inline: auto;" />
     </label>
-
 </p>
 <p>局面を単純化しなければという焦りから <strong>21&hellip; Rxf5?</strong> としたものの、<strong>22. Rxf5 Bxf5 23. Bxg7 Rxg7 24. Ng3 Rxg3 25. Kxg3</strong> の局面は思いのほか望みがなく、負けを早めた。代えて 21&hellip; Ne8 で &hellip; f6 のブロックを狙い、22. f6 なら Nd8-e6 から活用するプランとの比較だったが、結果的にそちらがましだったらしい。とはいえ残り 5 分ではどちらにせよ厳しかった。</p>
 <p>なお最善は 21&hellip; Bxf5。時間切迫もあり 22. d4 で駄目と早々に読みを打ち切ったが、22&hellip; Bxh3! 23. dxe4? Ng4! なら -1.5 まであった（ただし正確に対応されればちょっと不利）。</p>
@@ -291,39 +255,65 @@
     </main>
     
 <footer class="footer">
-    <span>&copy; 2026 <a href="https://ivorypawn.github.io/">HideOut</a></span>
+        <span>&copy; 2026 <a href="https://ivorypawn.github.io/">HideOut</a></span> · 
+
+    
+    
     <span>
         Powered by
-        <a href="https://gohugo.io/">Hugo</a> &
-        <a href="https://github.com/adityatelange/hugo-PaperMod/">PaperMod</a>
+        <a href="https://gohugo.io/?utm_source=papermod" rel="noopener" target="_blank">Hugo</a> &
+        <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
     </span>
 </footer>
-<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link" id="top-link" accesskey="g">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" fill="currentColor">
-        <path d="M12 6H0l6-6z" />
+<a href="#top" id="top-link" class="top-link hidden" aria-label="go to top" title="Go to Top (Alt + G)" accesskey="g">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevrons-up">
+        <polyline points="17 11 12 6 7 11"></polyline>
+        <polyline points="17 18 12 13 7 18"></polyline>
     </svg>
 </a>
 
 <script>
-    let menu = document.getElementById('menu')
+    let menu = document.getElementById('menu');
     if (menu) {
-        menu.scrollLeft = localStorage.getItem("menu-scroll-position");
-        menu.onscroll = function () {
-            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+        
+        const scrollPosition = localStorage.getItem("menu-scroll-position");
+        if (scrollPosition) {
+            menu.scrollLeft = parseInt(scrollPosition, 10);
         }
+        
+        
+        let menuScrollTimeout;
+        menu.addEventListener("scroll", function () {
+            clearTimeout(menuScrollTimeout);
+            menuScrollTimeout = setTimeout(function () {
+                localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+            }, 150);
+        }, { passive: true });
     }
 
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener("click", function (e) {
-            e.preventDefault();
             var id = this.getAttribute("href").substr(1);
+            const target = document.querySelector(`[id='${decodeURIComponent(id)}']`);
+            
+            if (!target) {
+                return;
+            }
+            e.preventDefault();
             if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
+                target.scrollIntoView({
                     behavior: "smooth"
                 });
             } else {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
+                target.scrollIntoView();
             }
+            
+            
+            if (target.tabIndex < 0 && !target.hasAttribute("tabindex")) {
+                target.setAttribute("tabindex", "-1");
+            }
+            target.focus({ preventScroll: true });
             if (id === "top") {
                 history.replaceState(null, null, " ");
             } else {
@@ -334,25 +324,31 @@
 
 </script>
 <script>
-    var mybutton = document.getElementById("top-link");
-    window.onscroll = function () {
-        if (document.body.scrollTop > 800 || document.documentElement.scrollTop > 800) {
-            mybutton.style.visibility = "visible";
-            mybutton.style.opacity = "1";
-        } else {
-            mybutton.style.visibility = "hidden";
-            mybutton.style.opacity = "0";
+    var toplink = document.getElementById("top-link");
+    var scrollTicking = false;
+    
+    window.addEventListener("scroll", function () {
+        if (scrollTicking) {
+            return;
         }
-    };
+        scrollTicking = true;
+        requestAnimationFrame(function () {
+            const scrollThreshold = window.innerHeight;
+            const shown = document.body.scrollTop > scrollThreshold || document.documentElement.scrollTop > scrollThreshold;
+            toplink.classList.toggle("hidden", !shown);
+            scrollTicking = false;
+        });
+    }, { passive: true });
 
 </script>
 <script>
     document.getElementById("theme-toggle").addEventListener("click", () => {
-        if (document.body.className.includes("dark")) {
-            document.body.classList.remove('dark');
+        const html = document.querySelector("html");
+        if (html.dataset.theme === "dark") {
+            html.dataset.theme = 'light';
             localStorage.setItem("pref-theme", 'light');
         } else {
-            document.body.classList.add('dark');
+            html.dataset.theme = 'dark';
             localStorage.setItem("pref-theme", 'dark');
         }
     })
