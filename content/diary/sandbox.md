@@ -29,6 +29,27 @@ draft: true
 - [Diagrams](https://gohugo.io/content-management/diagrams/)
 - [HUGOサイトでMermaid記法](https://tech.nosuz.jp/post/2022-02/mermaid/)
 
+### Mermaid (2-column CSS Grid)
+
+{{< grid >}}
+```mermaid
+graph TD
+  A["選択肢A (例: ▲7六歩)"] --> A1["△8四歩"]
+  A1 --> A11["▲6八銀"]
+  A1 --> A12["▲2六歩"]
+  A1 --> A13["▲7八金"]
+```
+
+```mermaid
+graph TD
+  B["選択肢B (例: ▲2六歩)"] --> B1["△8四歩"]
+  B1 --> B11["▲2五歩"]
+  B1 --> B12["▲7六歩"]
+  B1 --> B13["▲7八金"]
+  B1 --> B14["▲6八銀"]
+```
+{{< /grid >}}
+
 ## $\LaTeX$
 
 $$

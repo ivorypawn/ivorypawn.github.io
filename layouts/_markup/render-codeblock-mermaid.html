@@ -1,0 +1,19 @@
+{{- .Page.Store.Set "hasMermaid" true -}}
+{{- $classes := slice "mermaid" -}}
+{{- with .Attributes.class -}}
+  {{- $classes = $classes | append . -}}
+{{- end -}}
+{{- $caption := .Attributes.caption | default "" -}}
+<figure class="mermaid-figure">
+  <pre class="{{ delimit $classes " " }}"
+    {{- range $k, $v := .Attributes -}}
+      {{- if and (ne $k "class") (ne $k "caption") -}}
+        {{- printf " %s=%q" $k $v | safeHTMLAttr -}}
+      {{- end -}}
+    {{- end -}}>
+    {{- .Inner | strings.TrimSpace | htmlEscape | safeHTML -}}
+  </pre>
+  {{- with $caption }}
+  <figcaption class="mermaid-caption">{{ . }}</figcaption>
+  {{- end }}
+</figure>

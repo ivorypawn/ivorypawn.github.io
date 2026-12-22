@@ -1,0 +1,108 @@
+/* Mermaid diagrams & CSS Grid multi-column layout */
+
+.post-content .mermaid-figure {
+    margin: 1.25rem 0;
+    padding: 1rem;
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+    background: var(--entry);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+}
+
+.post-content pre.mermaid {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    background: transparent !important;
+    border: none;
+    border-radius: 0;
+    overflow-x: auto;
+    color: var(--content);
+    font-family: 'Source Code Pro', monospace;
+    font-size: 0.85rem;
+    line-height: 1.5;
+}
+
+.post-content pre.mermaid[data-processed="true"] {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: inherit;
+    font-size: inherit;
+    line-height: normal;
+}
+
+.post-content pre.mermaid svg {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+.post-content pre.mermaid svg:hover {
+    color: inherit;
+}
+
+.post-content .mermaid-figure > .mermaid-caption {
+    margin: 0.5rem 0 0;
+    font-size: 0.85rem;
+    font-weight: 400;
+    line-height: 1.4;
+    color: var(--secondary);
+    text-align: center;
+}
+
+/* Responsive CSS Grid layout (defaults to 2 columns) */
+.post-content.md-content .md-grid {
+    display: grid;
+    grid-template-columns: repeat(var(--md-grid-cols, 2), minmax(0, 1fr));
+    gap: var(--md-grid-gap, 1rem);
+    align-items: var(--md-grid-align, stretch);
+    margin: 1.25rem 0;
+}
+
+.post-content.md-content .md-grid > * {
+    min-width: 0;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.post-content.md-content .md-grid > .mermaid-figure {
+    margin: 0;
+    padding: 0.75rem;
+    height: 100%;
+}
+
+.post-content .md-grid-item {
+    min-width: 0;
+}
+
+.post-content .md-grid-item > :first-child {
+    margin-top: 0;
+}
+
+.post-content .md-grid-item > :last-child {
+    margin-bottom: 0;
+}
+
+.post-content .md-grid-item .mermaid-figure {
+    margin: 0.75rem 0;
+    padding: 0.75rem;
+}
+
+.post-content .md-grid-item > .mermaid-figure:last-child {
+    margin-bottom: 0;
+}
+
+@media (max-width: 640px) {
+    .post-content.md-content .md-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .post-content.md-content .md-grid > .mermaid-figure {
+        height: auto;
+    }
+}

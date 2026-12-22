@@ -1,0 +1,19 @@
+{{- $cols := "2" -}}
+{{- $gap := "" -}}
+{{- $align := "" -}}
+{{- $extraClass := "" -}}
+{{- if .IsNamedParams -}}
+  {{- with .Get "cols" }}{{ $cols = printf "%v" . }}{{ end -}}
+  {{- with .Get "gap" }}{{ $gap = . }}{{ end -}}
+  {{- with .Get "align" }}{{ $align = . }}{{ end -}}
+  {{- with .Get "class" }}{{ $extraClass = . }}{{ end -}}
+{{- else -}}
+  {{- with .Get 0 }}{{ $cols = printf "%v" . }}{{ end -}}
+  {{- with .Get 1 }}{{ $gap = . }}{{ end -}}
+{{- end -}}
+{{- $styles := slice (printf "--md-grid-cols: %s" $cols) -}}
+{{- with $gap }}{{ $styles = $styles | append (printf "--md-grid-gap: %s" .) }}{{ end -}}
+{{- with $align }}{{ $styles = $styles | append (printf "--md-grid-align: %s" .) }}{{ end -}}
+<div class="md-grid{{ with $extraClass }} {{ . }}{{ end }}" style="{{ delimit $styles "; " | safeCSS }}">
+{{ .Inner | strings.TrimSpace | .Page.RenderString (dict "display" "block") }}
+</div>

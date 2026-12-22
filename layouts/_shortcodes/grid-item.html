@@ -1,0 +1,9 @@
+{{- $extraClass := "" -}}
+{{- if .IsNamedParams -}}
+  {{- with .Get "class" }}{{ $extraClass = . }}{{ end -}}
+{{- else -}}
+  {{- with .Get 0 }}{{ $extraClass = . }}{{ end -}}
+{{- end -}}
+<div class="md-grid-item{{ with $extraClass }} {{ . }}{{ end }}">
+{{ .Inner | strings.TrimSpace | .Page.RenderString (dict "display" "block") }}
+</div>
