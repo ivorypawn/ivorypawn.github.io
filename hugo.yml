@@ -8,6 +8,7 @@ defaultContentLanguage: "ja"
 hasCJKLanguage: true
 
 title: "HideOut"
+pluralizeListTitles: false
 
 pagination:
   pagerSize: 8
@@ -52,16 +53,16 @@ params:
 
 menu:
   main:
-    - identifier: blog
-      name: blog
-      url: blog/
+    - identifier: diary
+      name: Diary
+      url: diary/
       weight: 5
     - identifier: notes
-      name: notes
+      name: Notes
       url: notes/
       weight: 10
     - identifier: tags
-      name: tags
+      name: Tags
       url: tags/
       weight: 15
 

@@ -19,7 +19,7 @@ the Hugo executable.
 
 ```sh
 hugo new notes/Test/index.md
-hugo new blog/yyyy-mm-dd/index.md
+hugo new diary/yyyy-mm-dd/index.md
 
 hugo
 hugo server
@@ -28,7 +28,7 @@ hugo server
 If using the project-local Windows executable:
 
 ```powershell
-.\.tools\hugo\hugo.exe new --kind chat blog/yyyy-mm-dd/index.md
+.\.tools\hugo\hugo.exe new --kind chat diary/yyyy-mm-dd/index.md
 .\.tools\hugo\hugo.exe
 .\.tools\hugo\hugo.exe server --renderToMemory
 ```
@@ -38,7 +38,7 @@ If using the project-local Windows executable:
 Create a chat-log style article using the `chat` archetype (`archetypes/chat.md`):
 
 ```powershell
-.\.tools\hugo\hugo.exe new --kind chat blog/yyyy-mm-dd/index.md
+.\.tools\hugo\hugo.exe new --kind chat diary/yyyy-mm-dd/index.md
 ```
 
 - Set `layout: "chat"` and define reusable `speakers` in front matter (`name`, `role`, `avatar`, `initials`, `theme`, `own`, or custom `avatar_bg` / `avatar_color` / `dark_avatar_bg` / `dark_avatar_color`).

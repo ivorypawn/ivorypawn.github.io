@@ -2,22 +2,22 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>HideOut</title>
-    <link>https://ivorypawn.github.io/</link>
+    <link>http://localhost:1313/</link>
     <description>Recent content on HideOut</description>
     <generator>Hugo</generator>
     <language>ja-jp</language>
     <lastBuildDate>Tue, 22 Dec 2026 01:32:03 +0900</lastBuildDate>
-    <atom:link href="https://ivorypawn.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>チャットログ形式記事</title>
-      <link>https://ivorypawn.github.io/blog/2026-12-22/</link>
+      <link>http://localhost:1313/diary/2026-12-22/</link>
       <pubDate>Tue, 22 Dec 2026 01:32:03 +0900</pubDate>
-      <guid>https://ivorypawn.github.io/blog/2026-12-22/</guid>
+      <guid>http://localhost:1313/diary/2026-12-22/</guid>
       <description>&lt;p&gt;シンプルなチャットログライク記事テンプレートを生成した。&lt;/p&gt;
 &lt;hr&gt;
 &lt;section class=&#34;chat-turn chat-own&#34; aria-labelledby=&#34;chat-speaker-0&#34;&gt;
   &lt;div class=&#34;chat-speaker&#34;&gt;
-    &lt;span class=&#34;chat-avatar&#34; aria-hidden=&#34;true&#34;&gt;&lt;img src=&#34;https://ivorypawn.github.io/profile.png&#34; alt=&#34;&#34; width=&#34;36&#34; height=&#34;36&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&lt;/span&gt;
+    &lt;span class=&#34;chat-avatar&#34; aria-hidden=&#34;true&#34;&gt;&lt;img src=&#34;http://localhost:1313/profile.png&#34; alt=&#34;&#34; width=&#34;36&#34; height=&#34;36&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&lt;/span&gt;
     &lt;div class=&#34;chat-speaker-meta&#34;&gt;
       &lt;div class=&#34;chat-speaker-heading&#34;&gt;
         &lt;span class=&#34;chat-speaker-name&#34; id=&#34;chat-speaker-0&#34;&gt;Takahashi&lt;/span&gt;
@@ -33,9 +33,9 @@
     </item>
     <item>
       <title>2026 Club Cup Shogi Team Tournament Report</title>
-      <link>https://ivorypawn.github.io/blog/2026-09-13/en/</link>
+      <link>http://localhost:1313/diary/2026-09-13/en/</link>
       <pubDate>Sun, 13 Sep 2026 18:19:59 +0900</pubDate>
-      <guid>https://ivorypawn.github.io/blog/2026-09-13/en/</guid>
+      <guid>http://localhost:1313/diary/2026-09-13/en/</guid>
       <description>&lt;p&gt;（日本語版：&lt;a href=&#34;../jp/&#34;&gt;2026 クラブカップ将棋対抗戦記&lt;/a&gt;）&lt;/p&gt;
 &lt;p&gt;I played in the Club Cup in Kobe for the first time in well over a decade.&lt;/p&gt;
 &lt;h2 id=&#34;tournament-format&#34;&gt;Tournament Format&lt;/h2&gt;
@@ -57,9 +57,9 @@
     </item>
     <item>
       <title>2026 クラブカップ将棋対抗戦記</title>
-      <link>https://ivorypawn.github.io/blog/2026-09-13/jp/</link>
+      <link>http://localhost:1313/diary/2026-09-13/jp/</link>
       <pubDate>Sun, 13 Sep 2026 12:50:15 +0900</pubDate>
-      <guid>https://ivorypawn.github.io/blog/2026-09-13/jp/</guid>
+      <guid>http://localhost:1313/diary/2026-09-13/jp/</guid>
       <description>&lt;p&gt;(English version: &lt;a href=&#34;../en/&#34;&gt;2026 Club Cup Shogi Team Tournament Report&lt;/a&gt;.)&lt;/p&gt;
 &lt;p&gt;十数年ぶりにクラブカップ in 神戸に出場しました。&lt;/p&gt;
 &lt;h2 id=&#34;大会概要&#34;&gt;大会概要&lt;/h2&gt;
@@ -78,15 +78,15 @@
     &lt;input type=&#34;checkbox&#34; id=&#34;zoomCheck-2926e&#34; hidden&gt;
     &lt;label for=&#34;zoomCheck-2926e&#34;&gt;
         &lt;img class=&#34;zoomCheck&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;
-            src=&#34;https://ivorypawn.github.io/blog/2026-09-13/IMG_0312.JPG&#34; alt=&#34;&#34; style=&#34;width: 400px; max-width: 100%; height: auto; display: block; margin: 1rem 0; margin-inline: auto;&#34; /&gt;
+            src=&#34;http://localhost:1313/diary/2026-09-13/IMG_0312.JPG&#34; alt=&#34;&#34; style=&#34;width: 400px; max-width: 100%; height: auto; display: block; margin: 1rem 0; margin-inline: auto;&#34; /&gt;
     &lt;/label&gt;
 &lt;/p&gt;</description>
     </item>
     <item>
       <title>國分『暇と退屈の倫理学』に関するメモ</title>
-      <link>https://ivorypawn.github.io/blog/2024-01-27/</link>
+      <link>http://localhost:1313/diary/2024-01-27/</link>
       <pubDate>Sat, 27 Jan 2024 15:28:18 +0900</pubDate>
-      <guid>https://ivorypawn.github.io/blog/2024-01-27/</guid>
+      <guid>http://localhost:1313/diary/2024-01-27/</guid>
       <description>&lt;p&gt;（底本：國分功一郎『暇と退屈の倫理学』初版第五刷，朝日出版社）&lt;/p&gt;
 &lt;p&gt;本書に登場する引用を時系列順に整理する．&lt;/p&gt;
 &lt;h2 id=&#34;序章-好きなこととは何か&#34;&gt;序章 「好きなこと」とは何か&lt;/h2&gt;
@@ -98,9 +98,9 @@
     </item>
     <item>
       <title>将棋 AI を利用した学習に関する雑感</title>
-      <link>https://ivorypawn.github.io/blog/2023-11-07/</link>
+      <link>http://localhost:1313/diary/2023-11-07/</link>
       <pubDate>Tue, 07 Nov 2023 16:15:15 +0900</pubDate>
-      <guid>https://ivorypawn.github.io/blog/2023-11-07/</guid>
+      <guid>http://localhost:1313/diary/2023-11-07/</guid>
       <description>&lt;p&gt;自身の敗局を並べるのは，有効な棋力向上の手段である．そこには主に 2 つの観点が存在する．&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;どれが悪手で何が最善だったのか（&lt;strong&gt;客観的・演繹的&lt;/strong&gt;）&lt;/li&gt;
@@ -110,9 +110,9 @@
     </item>
     <item>
       <title>珈琲飲みたい</title>
-      <link>https://ivorypawn.github.io/blog/2023-11-03/</link>
+      <link>http://localhost:1313/diary/2023-11-03/</link>
       <pubDate>Fri, 03 Nov 2023 14:37:49 +0900</pubDate>
-      <guid>https://ivorypawn.github.io/blog/2023-11-03/</guid>
+      <guid>http://localhost:1313/diary/2023-11-03/</guid>
       <description>&lt;p&gt;トップページに珈琲乞食リンクをつけた．&lt;/p&gt;
 &lt;p&gt;現状，記事に挿入すると &lt;code&gt;text-decoration:none !important&lt;/code&gt; が効かず下線が表示される．&lt;/p&gt;
 
@@ -125,9 +125,9 @@
     </item>
     <item>
       <title>アマ王将北陸予選レポート</title>
-      <link>https://ivorypawn.github.io/blog/2023-09-11/</link>
+      <link>http://localhost:1313/diary/2023-09-11/</link>
       <pubDate>Mon, 11 Sep 2023 18:36:55 +0900</pubDate>
-      <guid>https://ivorypawn.github.io/blog/2023-09-11/</guid>
+      <guid>http://localhost:1313/diary/2023-09-11/</guid>
       <description>&lt;p&gt;2023-09-10 に行われたアマ王将北陸予選を振り返る。&lt;/p&gt;
 &lt;h2 id=&#34;本戦-2-回戦&#34;&gt;本戦 2 回戦&lt;/h2&gt;
 &lt;p&gt;私が後手。&lt;/p&gt;
@@ -136,25 +136,25 @@
     &lt;input type=&#34;checkbox&#34; id=&#34;zoomCheck-fe07e&#34; hidden&gt;
     &lt;label for=&#34;zoomCheck-fe07e&#34;&gt;
         &lt;img class=&#34;zoomCheck&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;
-            src=&#34;https://ivorypawn.github.io/blog/2023-09-11/01.png&#34; alt=&#34;&#34; style=&#34;width: 400px; max-width: 100%; height: auto; display: block; margin: 1rem 0; margin-inline: auto;&#34; /&gt;
+            src=&#34;http://localhost:1313/diary/2023-09-11/01.png&#34; alt=&#34;&#34; style=&#34;width: 400px; max-width: 100%; height: auto; display: block; margin: 1rem 0; margin-inline: auto;&#34; /&gt;
     &lt;/label&gt;
 &lt;/p&gt;
 &lt;p&gt;直前に並べていた &lt;a href=&#34;https://shogidb2.com/games/96ccddc8b48ae34e76b3a520fe9a8c09da1609e7#l2gkg1nl%2F1r1s2s2%2F2npp1bpp%2Fp1p2pp2%2F1p5P1%2FP1P3P2%2F1PBPPPS1P%2F1S1K3R1%2FLN1G1G1NL%20b%20-%2021&#34;&gt;2021-02-12 竜王戦 斎藤慎太郎-佐藤和俊&lt;/a&gt; の類型になったため、興味本位で誘導してみたが、&lt;strong&gt;☗５８金右&lt;/strong&gt; でいきなりよく分からなくなった。&lt;/p&gt;</description>
     </item>
     <item>
       <title>Japan Chess Classic 2023 レポート</title>
-      <link>https://ivorypawn.github.io/blog/2023-07-22/</link>
+      <link>http://localhost:1313/diary/2023-07-22/</link>
       <pubDate>Sat, 22 Jul 2023 06:11:56 +0900</pubDate>
-      <guid>https://ivorypawn.github.io/blog/2023-07-22/</guid>
+      <guid>http://localhost:1313/diary/2023-07-22/</guid>
       <description>&lt;p&gt;三宮で開催された &lt;a href=&#34;https://japanchess.org/2023/03/japan-chess-classic_2023/&#34;&gt;ジャパンチェスクラシック 2023&lt;/a&gt; に参加しました。印象に残った局（おもに敗局）を振り返ります。&lt;/p&gt;
 &lt;h2 id=&#34;715-1430-r3-kojima-s-im-jpn-2335---takahashi-h-jpn-1930-1-0&#34;&gt;7/15 14:30 R3 Kojima, S (IM, JPN, 2335) - Takahashi, H (JPN, 1930) 1-0&lt;/h2&gt;
 &lt;p&gt;2 連勝後の R3 で IM 小島さんとマッチング。&lt;/p&gt;</description>
     </item>
     <item>
       <title>KaTeX の挙動について</title>
-      <link>https://ivorypawn.github.io/blog/2023-06-21/02/</link>
+      <link>http://localhost:1313/diary/2023-06-21/02/</link>
       <pubDate>Wed, 21 Jun 2023 06:42:43 +0900</pubDate>
-      <guid>https://ivorypawn.github.io/blog/2023-06-21/02/</guid>
+      <guid>http://localhost:1313/diary/2023-06-21/02/</guid>
       <description>&lt;p&gt;PaperMod はデフォルトで数式を使えないため $\KaTeX$ を導入した。ヘッダに &lt;code&gt;math: true&lt;/code&gt; を追加すれば使える。&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;a href=&#34;https://chizuchizu.com/posts/katex/&#34;&gt;KaTeXに対応させた話&lt;/a&gt;&lt;/li&gt;
@@ -163,9 +163,9 @@
     </item>
     <item>
       <title>備忘録開設</title>
-      <link>https://ivorypawn.github.io/blog/2023-06-21/01/</link>
+      <link>http://localhost:1313/diary/2023-06-21/01/</link>
       <pubDate>Wed, 21 Jun 2023 03:53:32 +0900</pubDate>
-      <guid>https://ivorypawn.github.io/blog/2023-06-21/01/</guid>
+      <guid>http://localhost:1313/diary/2023-06-21/01/</guid>
       <description>&lt;p&gt;引っ越しがようやく落ち着いたので、Hugo で備忘録のためのウェブサイトを生成した。Github Pages で公開予定。&lt;/p&gt;
 &lt;p&gt;おもな内容：&lt;/p&gt;
 &lt;ul&gt;
@@ -178,9 +178,9 @@
     </item>
     <item>
       <title>Algebraic Topology 覚書</title>
-      <link>https://ivorypawn.github.io/notes/algebraic-topology/</link>
+      <link>http://localhost:1313/notes/algebraic-topology/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://ivorypawn.github.io/notes/algebraic-topology/</guid>
+      <guid>http://localhost:1313/notes/algebraic-topology/</guid>
       <description>&lt;p&gt;基礎の基礎から Vidit Nanda 先生の &lt;a href=&#34;https://people.maths.ox.ac.uk/nanda/cat/&#34;&gt;Computational Algebraic Topology&lt;/a&gt; で勉強したときのメモ．&lt;/p&gt;
 &lt;h2 id=&#34;複体&#34;&gt;複体&lt;/h2&gt;
 &lt;h2 id=&#34;ホモトピー&#34;&gt;ホモトピー&lt;/h2&gt;
@@ -188,14 +188,14 @@
     </item>
     <item>
       <title>Diffusion Model</title>
-      <link>https://ivorypawn.github.io/notes/diffusion-model/</link>
+      <link>http://localhost:1313/notes/diffusion-model/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://ivorypawn.github.io/notes/diffusion-model/</guid>
+      <guid>http://localhost:1313/notes/diffusion-model/</guid>
       <description>&lt;p&gt;
     &lt;input type=&#34;checkbox&#34; id=&#34;zoomCheck-b2f82&#34; hidden&gt;
     &lt;label for=&#34;zoomCheck-b2f82&#34;&gt;
         &lt;img class=&#34;zoomCheck&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;
-            src=&#34;https://ivorypawn.github.io/notes/diffusion-model/00.png&#34; alt=&#34;&#34; /&gt;
+            src=&#34;http://localhost:1313/notes/diffusion-model/00.png&#34; alt=&#34;&#34; /&gt;
     &lt;/label&gt;
 &lt;/p&gt;
 &lt;h2 id=&#34;概要&#34;&gt;概要&lt;/h2&gt;
@@ -207,18 +207,18 @@
     </item>
     <item>
       <title>GBDT</title>
-      <link>https://ivorypawn.github.io/notes/gbdt/</link>
+      <link>http://localhost:1313/notes/gbdt/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://ivorypawn.github.io/notes/gbdt/</guid>
+      <guid>http://localhost:1313/notes/gbdt/</guid>
       <description>&lt;h2 id=&#34;概要&#34;&gt;概要&lt;/h2&gt;
 &lt;p&gt;GBDT(Gradient Boosting Decision Tree; 勾配ブースティング決定木) は，決定木によるアンサンブル学習の一種．Kaggle で頻用されている．&lt;/p&gt;
 &lt;p&gt;GBDT は決定木の列の推定を統合（boosting）することで高精度な予測を行う．決定木の列は，既存の列のアンサンブルから生じる誤差を予測する決定木を新たに生成するということを繰り返して，逐次的に生成される．&lt;/p&gt;</description>
     </item>
     <item>
       <title>Intrinsic Triangulations</title>
-      <link>https://ivorypawn.github.io/notes/intrinsic-triangulations/</link>
+      <link>http://localhost:1313/notes/intrinsic-triangulations/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://ivorypawn.github.io/notes/intrinsic-triangulations/</guid>
+      <guid>http://localhost:1313/notes/intrinsic-triangulations/</guid>
       <description>&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;
 			&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/gcRDdYrgOhg?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;
 		&lt;/div&gt;
@@ -229,14 +229,14 @@
     </item>
     <item>
       <title>Monte Carlo Geometry Processing</title>
-      <link>https://ivorypawn.github.io/notes/monte-carlo-geometry-processing/</link>
+      <link>http://localhost:1313/notes/monte-carlo-geometry-processing/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://ivorypawn.github.io/notes/monte-carlo-geometry-processing/</guid>
+      <guid>http://localhost:1313/notes/monte-carlo-geometry-processing/</guid>
       <description>&lt;p&gt;
     &lt;input type=&#34;checkbox&#34; id=&#34;zoomCheck-b2f82&#34; hidden&gt;
     &lt;label for=&#34;zoomCheck-b2f82&#34;&gt;
         &lt;img class=&#34;zoomCheck&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;
-            src=&#34;https://ivorypawn.github.io/notes/monte-carlo-geometry-processing/00.png&#34; alt=&#34;&#34; /&gt;
+            src=&#34;http://localhost:1313/notes/monte-carlo-geometry-processing/00.png&#34; alt=&#34;&#34; /&gt;
     &lt;/label&gt;
 &lt;/p&gt;
 &lt;h2 id=&#34;資料&#34;&gt;資料&lt;/h2&gt;
@@ -259,9 +259,9 @@ $$
     </item>
     <item>
       <title>Neural Geometric Level of Detail</title>
-      <link>https://ivorypawn.github.io/notes/nglod/</link>
+      <link>http://localhost:1313/notes/nglod/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://ivorypawn.github.io/notes/nglod/</guid>
+      <guid>http://localhost:1313/notes/nglod/</guid>
       <description>&lt;h2 id=&#34;資料&#34;&gt;資料&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;Towaki Takikawa, Joey Litalien, Kangxue Yin, Karsten Kreis, Charles Loop, Derek Nowrouzezahrai, Alec Jacobson, Morgan McGuire, &amp;amp; Sanja Fidler (2021). &lt;a href=&#34;https://research.nvidia.com/labs/toronto-ai/nglod/&#34;&gt;Neural Geometric Level of Detail: Real-time Rendering with Implicit 3D Shapes&lt;/a&gt;.&lt;/li&gt;
@@ -273,9 +273,9 @@ $$
     </item>
     <item>
       <title>Sandbox</title>
-      <link>https://ivorypawn.github.io/blog/sandbox/</link>
+      <link>http://localhost:1313/diary/sandbox/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://ivorypawn.github.io/blog/sandbox/</guid>
+      <guid>http://localhost:1313/diary/sandbox/</guid>
       <description>&lt;h2 id=&#34;markdown-all-in-one-vscode&#34;&gt;Markdown All in One (VSCode)&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;code&gt;Alt + S&lt;/code&gt; で打ち消し線&lt;/li&gt;
@@ -404,14 +404,14 @@ $$&lt;/p&gt;</description>
     </item>
     <item>
       <title>Stochastic Poisson Surface Reconstruction</title>
-      <link>https://ivorypawn.github.io/notes/stochastic-poisson-surface-reconstruction/</link>
+      <link>http://localhost:1313/notes/stochastic-poisson-surface-reconstruction/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://ivorypawn.github.io/notes/stochastic-poisson-surface-reconstruction/</guid>
+      <guid>http://localhost:1313/notes/stochastic-poisson-surface-reconstruction/</guid>
       <description>&lt;p&gt;
     &lt;input type=&#34;checkbox&#34; id=&#34;zoomCheck-77928&#34; hidden&gt;
     &lt;label for=&#34;zoomCheck-77928&#34;&gt;
         &lt;img class=&#34;zoomCheck&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;
-            src=&#34;https://ivorypawn.github.io/notes/stochastic-poisson-surface-reconstruction/00.png#center&#34; alt=&#34;&#34; /&gt;
+            src=&#34;http://localhost:1313/notes/stochastic-poisson-surface-reconstruction/00.png#center&#34; alt=&#34;&#34; /&gt;
     &lt;/label&gt;
 &lt;/p&gt;
 &lt;h2 id=&#34;概要&#34;&gt;概要&lt;/h2&gt;
@@ -423,9 +423,9 @@ $$&lt;/p&gt;</description>
     </item>
     <item>
       <title>Unity 覚書</title>
-      <link>https://ivorypawn.github.io/notes/unity/</link>
+      <link>http://localhost:1313/notes/unity/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://ivorypawn.github.io/notes/unity/</guid>
+      <guid>http://localhost:1313/notes/unity/</guid>
       <description>&lt;p&gt;Unity 備忘録を集約．初歩的な内容が中心．環境は Windows 10 + Visual Studio 2022．&lt;/p&gt;
 &lt;h2 id=&#34;資料&#34;&gt;資料&lt;/h2&gt;
 &lt;p&gt;適宜追加．&lt;/p&gt;
@@ -461,9 +461,9 @@ $$&lt;/p&gt;</description>
     </item>
     <item>
       <title>Wavelet Matrix</title>
-      <link>https://ivorypawn.github.io/notes/wavelet-matrix/</link>
+      <link>http://localhost:1313/notes/wavelet-matrix/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://ivorypawn.github.io/notes/wavelet-matrix/</guid>
+      <guid>http://localhost:1313/notes/wavelet-matrix/</guid>
       <description>&lt;h2 id=&#34;概要&#34;&gt;概要&lt;/h2&gt;
 &lt;p&gt;～数十億の大規模データ上で、特定範囲の極値や頻度などが高速に求められる構造。&lt;/p&gt;
 &lt;p&gt;多次元への拡張も可能。&lt;/p&gt;
@@ -489,9 +489,9 @@ $$&lt;/p&gt;</description>
     </item>
     <item>
       <title>Word Tour</title>
-      <link>https://ivorypawn.github.io/notes/wordtour/</link>
+      <link>http://localhost:1313/notes/wordtour/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://ivorypawn.github.io/notes/wordtour/</guid>
+      <guid>http://localhost:1313/notes/wordtour/</guid>
       <description>&lt;p&gt;単語埋め込みを健全性を保持したまま一次元へ次元削減する手法の提案．World ではない．&lt;/p&gt;
 &lt;h2 id=&#34;資料&#34;&gt;資料&lt;/h2&gt;
 &lt;ol&gt;
@@ -504,9 +504,9 @@ $$&lt;/p&gt;</description>
     </item>
     <item>
       <title>デザインに関する覚書</title>
-      <link>https://ivorypawn.github.io/notes/design/</link>
+      <link>http://localhost:1313/notes/design/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://ivorypawn.github.io/notes/design/</guid>
+      <guid>http://localhost:1313/notes/design/</guid>
       <description>&lt;p&gt;UI/UX，資料づくり，プレゼン本番で心がけることなどの個人用まとめ．&lt;/p&gt;
 &lt;h2 id=&#34;ui-制作&#34;&gt;UI 制作&lt;/h2&gt;
 &lt;ul&gt;
@@ -523,40 +523,40 @@ $$&lt;/p&gt;</description>
     </item>
     <item>
       <title>ベイズ推定覚書</title>
-      <link>https://ivorypawn.github.io/notes/bayes/</link>
+      <link>http://localhost:1313/notes/bayes/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://ivorypawn.github.io/notes/bayes/</guid>
+      <guid>http://localhost:1313/notes/bayes/</guid>
       <description></description>
     </item>
     <item>
       <title>最適輸送問題覚書</title>
-      <link>https://ivorypawn.github.io/notes/optimal-transport/</link>
+      <link>http://localhost:1313/notes/optimal-transport/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://ivorypawn.github.io/notes/optimal-transport/</guid>
+      <guid>http://localhost:1313/notes/optimal-transport/</guid>
       <description>&lt;h2 id=&#34;資料&#34;&gt;資料&lt;/h2&gt;
 &lt;p&gt;基本的なところは佐藤竜馬先生の『最適輸送の理論とアルゴリズム』で勉強している．読んだ資料や活用事例，参加したオンライン勉強会へのリンクなど．&lt;/p&gt;</description>
     </item>
     <item>
       <title>将棋関連対訳例文仮安置所</title>
-      <link>https://ivorypawn.github.io/notes/translation/</link>
+      <link>http://localhost:1313/notes/translation/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://ivorypawn.github.io/notes/translation/</guid>
+      <guid>http://localhost:1313/notes/translation/</guid>
       <description>&lt;p&gt;原稿作成時の備忘録．後述のツールで文法や表現をチェックしているが，私個人の英語能力が高くないため，おかしな表現を含んでいる可能性は高い．&lt;/p&gt;
 &lt;p&gt;英文上の棋譜の記法は &lt;a href=&#34;https://en.wikipedia.org/wiki/Shogi_notation#Kitao%E2%80%93Kawasaki_notation&#34;&gt;Kitao–Kawasaki notation&lt;/a&gt; を採用する．&lt;/p&gt;</description>
     </item>
     <item>
       <title>発音に関する覚書</title>
-      <link>https://ivorypawn.github.io/notes/phonetics/</link>
+      <link>http://localhost:1313/notes/phonetics/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://ivorypawn.github.io/notes/phonetics/</guid>
+      <guid>http://localhost:1313/notes/phonetics/</guid>
       <description>&lt;h2 id=&#34;前置き&#34;&gt;前置き&lt;/h2&gt;
 &lt;p&gt;将棋の動画を収録する前から，英語の発音を矯正したいとは思っていた．最近引っ越した結果，近所で海外の旅行客を助ける機会が増えて，想像以上にいまの自分がダメなことに危機感を覚えたのもある．発音への自信のなさは，会話への消極性にもつながる．&lt;/p&gt;</description>
     </item>
     <item>
       <title>連想コンテナ覚書 (C&#43;&#43;)</title>
-      <link>https://ivorypawn.github.io/notes/map/</link>
+      <link>http://localhost:1313/notes/map/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://ivorypawn.github.io/notes/map/</guid>
+      <guid>http://localhost:1313/notes/map/</guid>
       <description>&lt;p&gt;&lt;code&gt;std::unordered_map&lt;/code&gt; や &lt;code&gt;boost::flat_map&lt;/code&gt; などのハッシュマップはほぼ $O(1)$ で探索でき，赤黒木の &lt;code&gt;std::map&lt;/code&gt; に比べて探索も走査も速いとされている．&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;a href=&#34;https://qiita.com/h_hiro_/items/a83a8fd2391d4a3f0e1c&#34;&gt;[C++] STLの型の使い分け&lt;/a&gt;&lt;/li&gt;
